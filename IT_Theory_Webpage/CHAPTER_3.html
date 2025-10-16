@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/queries.css">
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 3</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navigation nav-left">
+                <img src="Imgs/icons/logo.png" class="logo" alt="Logo">
+                <h1>IT Theory Notes</h1>
+            </div>
+            <div class="navigation">
+                <ul class="main-nav">
+                    <li><a href="index.html" class="nav-link">Chapter 1</a></li>
+                    <li><a href="CHAPTER_2.html" class="nav-link">Chapter 2</a></li>
+                    <li>
+                        <div class="p-c--box">
+                            <a href="CHAPTER_3.html" class="nav-link active-link">Chapter 3</a>
+                            <div class="p-c--content">
+                                <a href="#sensors"> Sensors </a>
+                                <br>
+                                <a href="#actuators"> Actuators </a>
+                                <br>
+                                <a href="#calibration"> Calibration </a>
+                                <br>
+                                <a href="#microprocessors"> Microprocessor Controlled Devices </a>
+                                <br>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="CHAPTER_5.html" class="nav-link">Chapter 5</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Chapter Header -->
+        <section class="content chapter-header">
+            <h1>CHAPTER 3: Monitoring & Control</h1>
+        </section>
+
+        <section class="content">
+            <div class="content-box">
+                                <!-- Add this table where appropriate in CHAPTER_3.html -->
+                <div class="standard-table pros_cons-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="col-1">Advantages</th>
+                                <th class="col-2">Disadvantages</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>24/7 Operational </td>
+                                <td>$$$ to build</td>
+                            </tr>
+                            <tr>
+                                <td> No human interaction </td>
+                                <td> Can make errors's, No supervision</td>
+                            </tr>
+                            <tr>
+                                <td>Operation in dangerous & remote places.</td>
+                                <td>Heavy reliance, disaster </td>
+                            </tr>
+                            <tr>
+                                <td>Continous measurements taken accuractly </td>
+                                <td>It may be unclear who is responsible if things go wrong</td>
+                            </tr>
+                            <tr>
+                                <td>Process Large Data quickly and react instantly</td>
+                                <td>$$$ to maintain</td>
+                            </tr>
+                            <tr>
+                                <td class="blank-row"></td>
+                                <td>Need back-up systems to ensure safety in critical systems</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sensors -->
+        <section class="content" id="sensors">
+            <div class="content-header"><h2>Sensors</h2></div>
+            <div class="content-box">
+
+                <div class="definition-box">
+                    <strong> Sensors </strong>
+                    <div class="definition-text">
+                        <p>
+                            Sensors are <span class="highlight blue-azure">input </span>  devices that collect <span class="highlight blue-azure">  data continuously </span> from the environment 
+                        </p>
+                    </div>
+                </div>
+
+                <div class="simple-table">
+                    <h3> Advantages: </h3>
+                    <table>
+                        <tr>
+                            <td> Work continuously <strong> 24/7 </strong> </td>
+                        </tr>
+                        <tr>
+                            <td> Operate in harmful  environments </td>
+                        </tr>
+                        <tr>
+                            <td> Provide accurate readings </td>
+                        </tr>
+
+                    </table>
+                </div>
+
+                
+
+                
+
+                <div class="standard-table multiple_pros_cons-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="col-1">Sensor</th>
+                                <th class="col-2">How it works</th>
+                                <th class="col-3">Used for</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-1">Touch sensors</td>
+                                <td>Detect when something makes contact with the sensor.</td>
+                                <td>(pressure sensors) Detect water levels in a tank or pond</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Temperature sensors</td>
+                                <td>Detect the heat level in a specific location or at a certain point.</td>
+                                <td>Air-conditioning and heating systems</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Light sensors </td>
+                                <td>Detect the  intensity of light.</td>
+                                <td>Automatic streetlights, Phone screen brightness</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Light sensors (source)</td>
+                                <td>Detect blockage of light by Car</td>
+                                <td>Car park barrier system detects vehicle approaching</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Moisture sensors</td>
+                                <td>Detect the concentration of liquids</td>
+                                <td>Water content in soil </td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">pH sensors</td>
+                                <td>Detect the acidity of a substance</td>
+                                <td>Checking the pH of soil</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Gas sensors</td>
+                                <td>Detect concentrations of specific gases</td>
+                                <td>Check concentration of 'CO', 'NO2' in air</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Infrared sensors</td>
+                                <td>Detect heat sources like the body or from fire.</td>
+                                <td>Burglar alarm systems.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Electromagnetic sensors</td>
+                                <td>Detect electrical currents and magnetic fields.</td>
+                                <td>Magnetic locks or detect vehicles passing by.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Ultrasonic sensors</td>
+                                <td>Detects ultrasonic waves.</td>
+                                <td>Avoid collisions between vehicles. </td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Induction loops</td>
+                                <td>Generate electrical currents.</td>
+                                <td>Induction loop embedded at entrance/exit to car park senses vehicle approaching and sends a signal to automatically open the barrier.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Sound sensors </td>
+                                <td>Detect sound waves in the air & vibrations.</td>
+                                <td>Used in air traffic control to measure the noise of aeroplanes taking off </td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Proximity sensors</td>
+                                <td>Measure the distance between the sensor and an object.</td>
+                                <td>Detect when your phone is close to your ear and turn off the screen.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Actuators -->
+        <section class="content" id="actuators">
+            <div class="content-header"><h2>Actuators</h2></div>
+            <div class="content-box">
+                
+                
+                <div class="definition-box">
+                    <strong> Actuators </strong>
+                    <div class="definition-text">
+                        <p>
+                            A type of 
+                            <span class="highlight blue-azure"> motor </span>
+                            used to 
+                            <span class="highlight blue-azure"> control and operate </span>
+                            another device 
+                        </p>
+                    </div>
+                </div>
+                <div class="simple-table">
+                    <table>
+                        <h3> Types of actuators:</h3>
+                        <tr>
+                            <td>
+                                <div class="hover-box">
+                                    <span class="h-b--trigger"> Electric </span>
+                                    <div class="h-b--content">
+                                        <p>
+                                            - Motors <br>
+                                            - Solonoids <br>
+                                        </p>
+                                    </div>
+                                </div> </td>
+                        </tr>
+                        <tr>
+                            <td>Hydraulic</td>
+                        </tr>
+                        <tr>
+                            <td>Pneumatic </td>
+                        </tr>
+                    </table>
+                </div>
+                    
+                 <!-- Table 3.3: Actuators -->
+                <div class="standard-table pros_cons-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="col-1">Advantages</th>
+                                <th class="col-2">Disadvantages</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Move devices without need for human interaction.</td>
+                                <td>Pneumatic actuators are noisy.</td>
+                            </tr>
+                            <tr>
+                                <td>Operate devices humans cannot lift </td>
+                                <td> &uparrow; $$$ of actuators</td>
+                            </tr>
+                            <tr>
+                                <td>Pperate more quickly than humans (faster reaction).</td>
+                                <td>Fluid leaks can be a problem in hydraulic actuators and prevent operation.</td>
+                            </tr>
+                            <tr>
+                                <td>Can make very accurate movements.</td>
+                                <td>Need calibrating to ensure accuracy.</td>
+                            </tr>
+                            <tr>
+                                <td>Can operate continuously with little maintenance needed.</td>
+                                <td>May need to be replaced – causing the system to stop.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="standard-table multiple_pros_cons-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="col-1">Actuator type</th>
+                                <th class="col-2">Description</th>
+                                <th class="col-3">Example of use</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="col-1">Linear</td>
+                                <td>Operates in a straight line.</td>
+                                <td>Pushing an object backwards and forwards such as a piston.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Rotary</td>
+                                <td>Rotates in a circular motion.</td>
+                                <td>Raising or lowering cables on a crane.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Soft</td>
+                                <td>Adaptive/non-rigid.</td>
+                                <td>Replicate (copy) muscles in humans or animals.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Hydraulic</td>
+                                <td>Actuators controlled by liquids.</td>
+                                <td>Mechanical diggers or robots.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Pneumatic</td>
+                                <td>Controlled by air.</td>
+                                <td>Fairground rides.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Electric</td>
+                                <td>Require electrical current to operate.</td>
+                                <td>Machinery such as a hoist on a crane.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Thermal</td>
+                                <td>Respond to heat changes.</td>
+                                <td>Opens valves to cool an engine, based on temperature of the engine.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Magnetic</td>
+                                <td>Controlled by magnetic fields.</td>
+                                <td>Locks a door if there is no electrical current.</td>
+                            </tr>
+                            <tr>
+                                <td class="col-1">Mechanical</td>
+                                <td>Requires physical contact with objects to move them.</td>
+                                <td>Screw jack (a lifting device) to close a large, heavy door in a bank vault.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Calibration -->
+        <section class="content" id="calibration">
+            <div class="content-header"><h2>**Calibration</h2></div>
+            <div class="content-box">
+                <div class="definition-box">
+                    <strong> Calibration </strong>
+                    <div class="definition-text">
+                        <p>
+
+                        </p>
+                    </div>
+                </div>
+                <p>Calibration ensures sensors record <strong>accurate readings</strong>.</p>
+                <ul>
+                    <li>Level of offset</li>
+                    <li>Linearity</li>
+                    <li>Sensitivity</li>
+                </ul>
+
+                <p><strong>Calibration reference:</strong> A standard value used to verify sensor accuracy.</p>
+
+                <div class="standard-table calibration-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Description</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>One-point</td>
+                                <td>Single sensor reading to calibrate device</td>
+                                <td>Sensor = 20K, Thermometer = 22K → Offset = -2K</td>
+                            </tr>
+                            <tr>
+                                <td>Two-point</td>
+                                <td>Two sensor readings to increase accuracy</td>
+                                <td>0K and 100K readings for linear calibration</td>
+                            </tr>
+                            <tr>
+                                <td>Multi-point</td>
+                                <td>More than 3 readings to improve accuracy across range</td>
+                                <td>20K, 40K, 60K, 80K, 100K with individual offsets</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Microprocessor Controlled Devices -->
+        <section class="content" id="microprocessors">
+            <div class="content-header"><h2>Microprocessor Controlled Devices</h2></div>
+            <div class="content-box">
+
+                <div class="definition-box">
+                    <strong> Microprocessor </strong>
+                    <div class="definition-text">
+                        <p> 
+                            An 
+                            <span class="highlight blue-azure"> integrated circult </span> to
+                            <span class="highlight blue-azure"> control and mangage  </span> 
+                            instructions and 
+                            <span class="highlight blue-azure"> execute </span> 
+                            actionable tasks. 
+                        </p>
+                    </div>
+                </div>
+
+                <div class="simple-table">
+                    <table>
+                        <h3> Uses </h3>
+                        <tr>
+                            <td> Control systems </td>
+                        </tr>
+                        <tr>
+                            <td> Monitoring systems </td>
+                        </tr>
+                        <tr>
+                            <td> Automated vehicles </td>
+                        </tr>
+                        <tr>
+                            <td> Embedded systems (washing machines, microwaves) </td>
+                        </tr>
+                        <tr> 
+                            <td> 
+                                <div class="hover-box">
+                                    <span class="h-b--trigger">Key Functions</span>
+                                    <div class="h-b--content">
+                                        <p>
+                                            - Decision making <br>
+                                            - Controlling actuators  <br>
+                                            - Monitoring sensors <br>
+                                            - Executing algorithms <br>
+                                        </p>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                    </table>
+                </div>
+                
+
+                
+                
+                <!-- Table 3.4: Microprocessors -->
+                <div class="standard-table pros_cons-table">
+                    <table>
+                        <thead> 
+                            <tr>
+                                <th class="col-1">Advantages</th>
+                                <th class="col-2">Disadvantages</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Programmed to execute several different tasks.</td>
+                                <td>Limit of size of data processed.</td>
+                            </tr>
+                            <tr>
+                                <td>They are small so can be easily built into different technologies.</td>
+                                <td>They can overheat if too much demand is there and may need cooling.</td>
+                            </tr>
+                            <tr>
+                                <td>They can process data immediately.</td>
+                                <td>They may break and the control system stops working.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Control Systems -->
+        <section class="content">
+            <div class="content-header"><h2>Control Systems</h2></div>
+            <div class="content-box">
+
+                <div class="definition-box">
+                                    <strong>Control Systems</strong>
+                                    <div class="definition-text">
+                                        <p>
+                                            Control systems manage processes by receiving input from sensors and using actuators to adjust outputs
+                                        </p>
+                                    </div>
+                                </div>
+                
+
+                <h3>Diagram (placeholder)</h3>
+                <div class="diagram-box">
+                    <p>[Sensor → Microprocessor → Actuator → Output]</p>
+                </div>
+
+                <div class="definition-box">
+                    <strong> Algorithm </strong>
+                    <div class="definition-text">
+                        <p>
+                            A <span class="highlight blue-azure">set of instructions </span> followed to achieve a specific outcome. 
+                        </p>
+                    </div>
+                </div>
+
+                
+
+                <div class="s-b-s">
+                    <div class="s-b-s--box">
+                        <h3> Control Systems: Air conditioner </h3>
+
+                        <!-- Suitable table for the air conditioner temperature control process (step-by-step) -->
+                        <div class="standard-table pros_cons-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th class="col-1">Step</th>
+                                        <th class="col-2">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>①</td>
+                                        <td><strong>User sets</strong> desired room temperature (e.g., 22°C).</td>
+                                    </tr>
+                                    <tr>
+                                        <td>②</td>
+                                        <td>The <strong>set value is stored</strong> in the system.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>③</td>
+                                        <td>A <strong>temperature sensor</strong> collects ambient room temperature data.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>④</td>
+                                        <td>Sensor data is <strong>converted from analogue to digital</strong> and sent to the microprocessor.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑤</td>
+                                        <td>The <strong>microprocessor compares</strong> the data to the stored value.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑥</td>
+                                        <td>If temperature is <strong>above 22°C</strong>, it sends a signal to an <strong>actuator to increase cooling</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑦</td>
+                                        <td>If temperature is <strong>below 22°C</strong>, it sends a signal to an <strong>actuator to increase heating</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑧</td>
+                                        <td>If temperature is <strong>equal to 22°C, no action</strong> is taken. The process <strong>repeats at set intervals</strong> (e.g., every minute).</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="s-b-s">
+                    <div class="s-b-s--box">
+                        <h3> Control Systems: Growing crops </h3>
+
+                        <!-- Suitable table for the greenhouse temperature control process (step-by-step) -->
+                        <div class="standard-table pros_cons-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th class="col-1">Step</th>
+                                        <th class="col-2">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>①</td>
+                                        <td><strong>Temperature sensor</strong> reads the current temperature inside the greenhouse.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>②</td>
+                                        <td>The sensor’s <strong>analogue data is converted to digital</strong> for processing.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>③</td>
+                                        <td>A <strong>microprocessor</strong> receives the data and compares it to the <strong>set range (22–25°C)</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>④</td>
+                                        <td>If temperature is <strong>within range, no action</strong> is taken.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑤</td>
+                                        <td>If temperature is <strong>above 25°C</strong>, the microprocessor signals an <strong>actuator to open a window</strong> and cool the air.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑥</td>
+                                        <td>If temperature is <strong>below 22°C</strong>, the microprocessor signals an <strong>actuator to turn on a heater</strong> and warm the air.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑦</td>
+                                        <td>The system uses <strong>feedback</strong> to monitor and adjust conditions continuously.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>⑧</td>
+                                        <td>The entire process is <strong>automatic and repeats</strong>, maintaining optimal crop growth.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+</body>
+</html>

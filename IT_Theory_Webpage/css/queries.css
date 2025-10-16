@@ -1,0 +1,56 @@
+@media screen and (max-width: 600px) {
+  .comparison-table table,
+  .comparison-table thead,
+  .comparison-table tbody,
+  .comparison-table th,
+  .comparison-table td,
+  .comparison-table tr {
+    display: block;
+  }
+
+  .comparison-table th {
+    text-align: center;
+  }
+
+  .comparison-table td {
+    padding: 10px;
+    border-bottom: none;
+  }
+}
+
+@media screen and (max-width:500px) {
+  .content {
+    width: 550px;
+    margin: 4rem auto;
+  }
+
+  .navigation h1 {
+    font-size: 1.4rem;
+  }
+
+  .navigation .logo {
+    width: 25%; 
+  }
+
+  nav {
+    
+    gap: 1rem;
+    height: auto;
+    
+  }
+  header {
+    width: 550px;
+  }
+
+ 
+
+  .main-nav {
+    gap: 0.5rem;
+  }
+
+  .nav-link:visited, .nav-link:link {
+    
+    font-size: 1.4rem;
+    
+  }
+}
