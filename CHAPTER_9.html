@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 9</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_9.html" class="nav-link active-link">
+                  Chapter 9</a
+                >
+                <div class="p-c--content">
+                  <a href="#what-if-goal-seek">What-if & Goal Seek</a>
+                  <br />
+                  <a href="#modelling-software">Modelling Software</a>
+                  <br />
+                  <a href="#applications-of-models">Applications</a>
+                  <br />
+                  <a href="#spreadsheet-models">Spreadsheet Models</a>
+                  <br />
+                  <a href="#simulation-advantages-disadvantages">Simulations</a>
+                  <br />
+                  <a href="#specialised-simulations">Specialised Scenarios</a>
+                  <br />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content chapter-header" id="what-if-goal-seek">
+        <h1>CHAPTER 9: Models, Simulations & What-if Analysis</h1>
+      </section>
+
+      <section class="content">
+        <div class="content-header">
+          <h2>What-if Analysis and Goal Seek</h2>
+        </div>
+        <div class="content-box">
+          <p>
+            What-if analysis and goal seek are tools that help planners and
+            analysts understand how changing inputs affects outcomes.
+          </p>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">What-if Analysis</th>
+                  <th class="col-2">Goal Seek</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    The process of changing variables within a model to see how
+                    those changes affect the outcome. It is used to predict
+                    results and work out answers to hypothetical scenarios.
+                  </td>
+                  <td>
+                    A specific part of what-if analysis where you set a desired
+                    target (the "goal") and the software calculates the input
+                    values needed to achieve it.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Example:</strong> Predicting the effect of a
+                    temperature rise in the Arctic or traffic queue changes
+                    based on vehicle percentages.
+                  </td>
+                  <td>
+                    <strong>Example:</strong> Determining the required selling
+                    price to reach a specific sales volume, or finding the
+                    "break-even" point.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="modelling-software">
+        <div class="content-header">
+          <h2>Characteristics of Modelling Software</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Specialist software</strong>
+            <div class="definition-text">
+              <p>
+                Specialist software is used to create simulations of real-world
+                systems. Examples include spreadsheets (for finance/stock) and
+                network simulators (e.g., Cloonix).
+              </p>
+            </div>
+          </div>
+
+          <div class="definition-box">
+            <strong>Computer Aided Design (CAD)</strong>
+            <div class="definition-text">
+              <p>
+                A type of simulation software used to produce 2D or 3D models of
+                physical objects (buildings, vehicles, etc.).
+              </p>
+            </div>
+          </div>
+
+          <div class="term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Key Feature</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">Adjust, add, remove objects</td>
+                  <td class="col-2">
+                    Alter the model by changing components, removing pieces, or
+                    adding new ones.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">View from different angles</td>
+                  <td class="col-2">
+                    Rotate and zoom to inspect the model from multiple
+                    perspectives.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Apply effects</td>
+                  <td class="col-2">
+                    Add lighting, colour, textures, or other visual effects to
+                    improve realism.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Technical layers</td>
+                  <td class="col-2">
+                    Focus on specific layers (e.g., wiring, plumbing, structure)
+                    for detailed analysis.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="simple-table s-b-s--box">
+              <h3>General Features of Modelling Software</h3>
+              <table>
+                <tr>
+                  <td>
+                    Variable Manipulation: Change data to model different
+                    scenarios.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    What-if & Goal Seek: Ask "what happens if..." or find inputs
+                    to achieve a goal.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Calculations: Uses formulas and functions for automatic
+                    recalculation when data changes.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Rules: Pre-defined rules that dictate how the model behaves
+                    (logic).
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Analysis: View and analyse different parts of the model
+                    independently.
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="simple-table s-b-s--box">
+              <h3>Case Study: Roller Coaster Simulation</h3>
+              <table>
+                <tr>
+                  <td>
+                    <strong>Variables:</strong> Drop height, loop radius,
+                    starting speed, carriage weight.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Calculations:</strong> Friction levels, effects of
+                    gravity, and g-force experienced by passengers.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Purpose:</strong> Ensuring safety in operation
+                    before physical construction.
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="applications-of-models">
+        <div class="content-header">
+          <h2>Applications of Computer Models</h2>
+        </div>
+        <div class="content-box">
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">General Advantages</th>
+                  <th class="col-2">General Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Safety: Test dangerous scenarios (explosions, crashes)
+                    without risk to life.
+                  </td>
+                  <td>
+                    Initial Cost: Specialized software and hardware (e.g.,
+                    flight cockpits) are very expensive.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Cost-effectiveness: Cheaper than building physical
+                    prototypes or wasting real fuel/materials.
+                  </td>
+                  <td>
+                    Human Error: The model is limited by the programmer's rules
+                    and assumptions.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Time: Can "speed up" time (e.g., climate change over
+                    decades) or "slow it down."
+                  </td>
+                  <td>
+                    Training: Staff must be trained specifically to use
+                    simulation equipment.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Repeatability: Simulations can be run thousands of times
+                    with slight variable changes.
+                  </td>
+                  <td class="blank-row"></td>
+                </tr>
+                <tr>
+                  <td>
+                    What-if Analysis: See consequences of actions before they
+                    are implemented.
+                  </td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    1. Training (e.g., Pilots, Nuclear Operators)
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Safety: Trainees can make mistakes (e.g., reactor
+                        meltdowns) in a virtual environment without real-world
+                        consequences.
+                      </li>
+                      <li>
+                        Scenario Control: Instructors can trigger
+                        rare/unpredictable events like engine failure or extreme
+                        turbulence.
+                      </li>
+                      <li>
+                        Cost: No "wear and tear" on expensive real-world
+                        machinery; no fuel/electricity costs.
+                      </li>
+                      <li>
+                        Progression: Allows a scaffolded learning
+                        approach—starting with simple tasks and increasing
+                        complexity.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">2. Financial Forecasting & Business</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Risk Mitigation: Test market changes (price drops/hikes)
+                        without risking actual bankruptcy.
+                      </li>
+                      <li>
+                        Goal Seek: Find the exact sales volume needed to reach a
+                        "break-even" point.
+                      </li>
+                      <li>
+                        Variables: Selling price, quantity supplied, seasonal
+                        trends, and competitor behavior.
+                      </li>
+                      <li>
+                        Optimization: Compare different designs (e.g., kitchen
+                        layouts) to find the most cost-effective option before
+                        purchasing materials.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">3. Weather & Climate Change</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Processing Power: Requires supercomputers due to
+                        millions of calculations per second.
+                      </li>
+                      <li>
+                        Weather (Short-term): Predicts immediate risks
+                        (hurricanes/floods) allowing for evacuations or crop
+                        harvesting.
+                      </li>
+                      <li>
+                        Climate (Long-term): Models atmosphere, oceans, and ice
+                        interactions over decades using complex laws of physics.
+                      </li>
+                      <li>
+                        Variables: Wind speed, temperature, moisture, and air
+                        particle reactions.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">4. Queue Management</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Efficiency: Helps businesses determine minimum staff
+                        needed to reduce wait times without over-hiring.
+                      </li>
+                      <li>
+                        Variables: Number of customers, service time per person,
+                        and "balking" (customers leaving because a queue is too
+                        long).
+                      </li>
+                      <li>
+                        Complexity: Simple queues (supermarkets) vs. complex
+                        queues (concerts with priority/VIP access).
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">5. Traffic Flow</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Planning: Test impact of new roads or shopping centres
+                        on local congestion before construction.
+                      </li>
+                      <li>
+                        Safety: Simulate accidents/roadblocks to see how traffic
+                        reroutes without real-world danger.
+                      </li>
+                      <li>
+                        Control Measures: Experiment with traffic light timings,
+                        speed limits, and roundabouts.
+                      </li>
+                      <li>
+                        Variables: Vehicle length, acceleration rates, and flow
+                        of streams of vehicles.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">6. Construction & Design</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Structural Integrity: Test how buildings react to
+                        earthquakes or high winds using different materials.
+                      </li>
+                      <li>
+                        Space Management: Model how people move through a
+                        building (lifts/corridors) to ensure efficiency.
+                      </li>
+                      <li>
+                        Visualisation: Use 3D models (CAD) to view designs from
+                        multiple angles, adjusting aesthetics and functionality.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="spreadsheet-models">
+        <div class="content-header">
+          <h2>Effectiveness of Spreadsheet Models</h2>
+        </div>
+        <div class="content-box">
+          <p>
+            Spreadsheet tools provide a simple way to build models using cells,
+            formulas, and built-in features like conditional formatting.
+          </p>
+
+          <div class="simple-table">
+            <h3>Spreadsheet Tools for Modelling</h3>
+            <table>
+              <tr>
+                <td>
+                  Variables: Cells that can be changed to perform What-if
+                  analysis.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Formulas and Functions: These act as the rules of the model.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Automatic Recalculation: Instant updates to the entire model
+                  when one variable changes.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Goal Seek: Finding the required input to reach a specific
+                  output.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Conditional Formatting & Graphs: Provide visual
+                  representations of data/forecasts.
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Benefits</th>
+                  <th class="col-2">Limitations</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Easy collaboration: Files can be shared and edited by
+                    multiple people easily.
+                  </td>
+                  <td>
+                    Accuracy risk: The model is only as good as the
+                    formulas/rules programmed into it.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Availability: Most organisations already own spreadsheet
+                    software (cost-effective).
+                  </td>
+                  <td>
+                    Simulation limits: Can only simulate numerical data; cannot
+                    simulate physical effects on objects.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Experimentation: Allows many users to test different
+                    scenarios simultaneously.
+                  </td>
+                  <td>
+                    Complexity: Creating highly accurate models requires
+                    advanced mathematical and IT expertise.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="simulation-advantages-disadvantages">
+        <div class="content-header">
+          <h2>Advantages and Disadvantages of Simulations</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Simulation</strong>
+            <div class="definition-text">
+              <p>
+                A simulation is the use of a computerised model to predict how a
+                real-life system might behave.
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Speed: Simulations can run faster than "real time"
+                    (predicting years of data in hours).
+                  </td>
+                  <td>
+                    Initial Cost: The specialized software and hardware (e.g.,
+                    flight cockpits) are very expensive.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Cost: No damage to actual equipment; no fuel or raw
+                    materials consumed.
+                  </td>
+                  <td>
+                    Human Error: The model is never a perfect representation; it
+                    is limited by the programmer's rules.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Safety: Equipment failure or dangerous events (earthquakes)
+                    can be tested with zero risk to life.
+                  </td>
+                  <td>
+                    Training: Staff must be trained specifically to use the
+                    simulation equipment.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Comparison: Multiple designs can be compared side-by-side
+                    quickly.
+                  </td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="specialised-simulations">
+        <div class="content-header">
+          <h2>Specialized Simulations</h2>
+        </div>
+        <div class="content-box">
+          <div class="standard-table term-table">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="col-1">Natural Disaster Planning</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Purpose: Predict effects of volcanoes, hurricanes, or
+                        tsunamis before they happen.
+                      </li>
+                      <li>
+                        Variables: Wind speed, wind direction, and temperature
+                        (to predict fire spread).
+                      </li>
+                      <li>
+                        Benefit: Allows planners to test evacuation routes and
+                        firefighting strategies safely.
+                      </li>
+                      <li>
+                        Limitation: Sudden changes in nature (e.g., wind shifts)
+                        are hard for models to predict perfectly.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Pilot & Driver Training</td>
+                  <td>
+                    <ul>
+                      <li>
+                        Flight Simulators: Replicate the cockpit and physical
+                        movement.
+                      </li>
+                      <li>
+                        Malfunctions: Pilots can practice responding to engine
+                        failure or cabin pressure loss.
+                      </li>
+                      <li>
+                        Logistics: Pilots can "land" at hundreds of different
+                        airports without the time/cost of flying to them.
+                      </li>
+                      <li>
+                        Driving Simulators: Allows learners to master controls
+                        without being a hazard to real traffic/pedestrians.
+                      </li>
+                      <li>
+                        Performance: Racing drivers (F1) use simulators to find
+                        optimum configurations and learn track layouts safely.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Nuclear Science Research</td>
+                  <td>
+                    <ul>
+                      <li>Safety: Prevents exposure to radiation.</li>
+                      <li>
+                        Variables: Adjust coolant temperature or reaction rates.
+                      </li>
+                      <li>
+                        Time Compression: Nuclear reactions that take years can
+                        be simulated in seconds.
+                      </li>
+                      <li>
+                        Requirement: Needs supercomputers because it involves
+                        calculating millions of particle collisions.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>

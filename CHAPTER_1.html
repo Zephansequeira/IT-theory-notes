@@ -1,0 +1,736 @@
+<!-- 
+
+Comparison Table : TEMPLATE 
+<div class="comparison-table">
+                    <table>
+                        <thread>
+                            <tr>
+                                <th class="col-1"></th>
+                                <th class="col-2"></th>
+                            </tr>
+                        </thread>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            
+                        </tbody>
+                    </table>
+                </div>
+                
+                
+ HOVER-BOX : TEMPLATE 
+
+                                    <div class="hover-box">
+                                    <span class="h-b--trigger"> Weather </span>
+                                    <div class="h-b--content">
+                                        <img src="your-weather-image.jpg" alt="Weather Icon">
+                                        <p>
+                                            <strong> Weather Data </strong> collected by agencies 
+                                            using satellitte, sensors and radar
+                                            Sensors:
+                                                T[K]
+                                                Pressure
+                                                Wind [speed , direction]
+                                                Humidity
+                                                Rain-fall
+                                                ultraviolet
+                                        </p>
+                                    </div>
+                                 </div>
+
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="index.html" class="nav-link active-link"> Chapter 1</a>
+                <div class="p-c--content">
+                  <a href="#data-info"> Data & Information </a>
+                  <br />
+                  <a href="#encryption"> Encryption </a>
+                  <br />
+                  <a href="#data-accuracy"> Accuracy of Data </a>
+                  <br />
+                  <a href="#data-processing"> Data Processing </a>
+                  <br />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content chapter-header" id="data-info">
+        <h1>CHAPTER 1: Data Processing & Information</h1>
+      </section>
+      <section class="content">
+        <div class="content-header">
+          <h2>Data & Information</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Data</strong>
+            <div class="definition-text">
+              <p>
+                <span class="highlight blue-azure"> Raw text </span>, numbers,
+                letters, symbols that have no meaning
+              </p>
+            </div>
+          </div>
+          <div class="definition-box">
+            <strong>Information</strong>
+            <div class="definition-text">
+              <p>
+                Data with
+                <span class="highlight blue-azure"> meaning & context </span>
+              </p>
+            </div>
+          </div>
+
+          <div class="s-b-s">
+            <div class="s-b-s--box">
+              <h3>Sources of Direct Data</h3>
+              <p>
+                Direct Data must be used for the purpose collected. Purpose must
+                be known
+              </p>
+              <ul class="s-b-s--list">
+                <li>Questionnaires</li>
+                <li>Interviews</li>
+                <li>Observation</li>
+                <li>Data Logging</li>
+              </ul>
+            </div>
+            <div class="s-b-s--box">
+              <h3>Sources of Indirect Data</h3>
+              <p>3rd party, collected for different purpose</p>
+              <ul class="s-b-s--list">
+                <li>
+                  <div class="hover-box">
+                    <span class="h-b--trigger"> Weather </span>
+                    <div class="h-b--content">
+                      <p>
+                        <span class="highlight green-yellow">
+                          indirect source
+                        </span>
+                        <br />
+
+                        Sensors: <br />
+                        - Temperature <br />
+                        - Pressure <br />
+                        - Wind [speed , direction] <br />
+                        - Humidity <br />
+                        - Rain-fall <br />
+                        - ultraviolet <br />
+                      </p>
+                    </div>
+                  </div>
+                </li>
+                <li>Census</li>
+                <li>Books,Libraries</li>
+                <li>Voting systems</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Direct Data Source</th>
+                  <th class="col-2">Indirect Data Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Relevant - Complete Data</td>
+                  <td>Additional - incomplete data exists</td>
+                </tr>
+                <tr>
+                  <td>Trusted Original Source</td>
+                  <td>Not Known Original Source</td>
+                </tr>
+                <tr>
+                  <td>&uparrow; Time to Gather Data</td>
+                  <td>Immediately available</td>
+                </tr>
+                <tr>
+                  <td>$$$ To Collect Large Data Samples</td>
+                  <td>Large Samples available online.</td>
+                </tr>
+                <tr>
+                  <td>Data UP-TO-DATE (collected recently)</td>
+                  <td>Not UP-TO-DATE (not recent)</td>
+                </tr>
+                <tr>
+                  <td>Direct data reduces Bias</td>
+                  <td>Indirect data is Biased.</td>
+                </tr>
+                <tr>
+                  <td>Data is collected and represented in format required</td>
+                  <td>Data is unlikely available in format required</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content">
+        <div class="content-header">
+          <h2>Quality Of Information</h2>
+        </div>
+        <div class="content-box">
+          <div class="simple-table">
+            <h3>Quality of Information</h3>
+            <table>
+              <tr>
+                <td>Accuracy</td>
+              </tr>
+              <tr>
+                <td>Relevance</td>
+              </tr>
+              <tr>
+                <td>Completeness</td>
+              </tr>
+              <tr>
+                <td>Level Of Detail</td>
+              </tr>
+              <tr>
+                <td>Age</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="encryption">
+        <div class="content-header">
+          <h2>Encryption</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong> Encryption </strong>
+            <div class="definition-text">
+              <p>
+                <span class="highlight blue-azure"> Scrambling data </span> so
+                it can only be accessed with
+                <span class="highlight blue-azure"> decryption key </span> [ no
+                unauthorized access ]
+              </p>
+            </div>
+          </div>
+
+          <div class="s-b-s">
+            <div class="s-b-s--box">
+              <h3>Symmetric</h3>
+              <p>
+                <strong>Same key</strong> is used
+                to encrypt and decrypt data by sender and receiver.
+              </p>
+            </div>
+            <div class="s-b-s--box">
+              <h3>Asymmetric</h3>
+              <p>
+                Data Encrypted (by recipient) &RightArrow;
+                <strong>Public Key</strong> <br />
+                Data Decrypted (by receiver) &RightArrow;
+                <strong>Private Key</strong> <br />
+                Decryption of message by &RightArrow;
+                <strong>Algorithm</strong>
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table term-table">
+            <h3>Key</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Term</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Public key</strong></td>
+                  <td>
+                    My public key used to encrypt a message being sent for me.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Private key</strong></td>
+                  <td>I can access my message by my private key.</td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Algorithm</strong></td>
+                  <td>
+                    Instructions a computer follows to achieve a specific
+                    outcome.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thread>
+                <tr>
+                  <th class="col-1">Asymmetric</th>
+                  <th class="col-2">Symmetric</th>
+                </tr>
+              </thread>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>More</strong> processing
+                    (longer time to decrypt data)
+                  </td>
+                  <td>
+                    <strong>Less</strong> processing
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>More</strong> secure ;
+                    decryption key not sent to another person
+                  </td>
+                  <td><strong>Less</strong> secure</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thread>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thread>
+              <tbody>
+                <tr>
+                  <td>More secure in transmission</td>
+                  <td>No Data Access if password forgotten</td>
+                </tr>
+                <tr>
+                  <td>Only read by decryption key holders</td>
+                  <td>Easy to guess decryption key</td>
+                </tr>
+                <tr>
+                  <td>
+                    &UpArrow; User Confidence to send personal data over
+                    internet
+                  </td>
+                  <td>
+                    Slower Transmission: (&uparrow;) Time taken to Encrypt
+                  </td>
+                </tr>
+                <tr>
+                  <td>Same rules and standards</td>
+                  <td>Easier to break if protocol relies on public key</td>
+                </tr>
+                <tr>
+                  <td>Work across a range of devices</td>
+                  <td>&uparrow; Network traffic</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Digital Certificate</h3>
+          <div class="simple-table">
+            <h3>Unique to every User</h3>
+            <table>
+              <tr>
+                <td>organisation name</td>
+              </tr>
+              <tr>
+                <td>Date of issue</td>
+              </tr>
+              <tr>
+                <td>
+                  User's
+                  <strong>public key</strong>
+                </td>
+              </tr>
+              <tr>
+                <td>User's email id</td>
+              </tr>
+              <tr>
+                <td>User's country</td>
+              </tr>
+              <tr>
+                <td>organisation that issued the certificate</td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Protocols (Set of rules to encrypt Data)</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Protocol</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>SSL &amp; TLS</strong></td>
+                  <td>
+                    <em>Transfer Layer Security</em> [TLS] /
+                    <em>Secure Socket Layer</em> [SSL]
+                    <ul>
+                      <li>
+                        Uses <strong>Asymmetric encryption</strong> for websites
+                      </li>
+                      <li>Establish <strong>secure</strong> connection</li>
+                      <li>
+                        <strong>Symmetric keys</strong> created: faster
+                        connection.
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>IPSec</strong></td>
+                  <td>
+                    Used to secure <strong>data</strong> being transferred over
+                    internet (Public networks, VPNs).
+                    <ul>
+                      <li><strong>Keys to encrypt data packets</strong></li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>TCP/IP</strong></td>
+                  <td>
+                    Sending and receiving <strong>data</strong> over internet.
+                    <ul>
+                      <li><strong>NO Encryption</strong></li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="data-accuracy">
+        <div class="content-header">
+          <h2>Accuracy of Data</h2>
+        </div>
+        <div class="content-box">
+          <h3>Validation Methods</h3>
+          <div class="definition-box">
+            <strong> Validation </strong>
+            <div class="definition-text">
+              <p>
+                Checking Data
+                <span class="highlight blue-azure"> matches the rules</span>
+                set.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-box">
+            <table>
+              <tbody>
+                <tr>
+                  <td>Presence</td>
+                </tr>
+                <tr>
+                  <td>Type</td>
+                </tr>
+                <tr>
+                  <td>Range</td>
+                </tr>
+                <tr>
+                  <td>Check Digit</td>
+                </tr>
+                <tr>
+                  <td>Lenght</td>
+                </tr>
+                <tr>
+                  <td>Character</td>
+                </tr>
+                <tr>
+                  <td>Format</td>
+                </tr>
+                <tr>
+                  <td>Lookup</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Verification Methods</h3>
+
+          <div class="definition-box">
+            <strong> Verification </strong>
+            <div class="definition-text">
+              <p>
+                Checking Data entered
+                <span class="highlight blue-azure">
+                  matches the original source
+                </span>
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-box">
+            <table>
+              <tbody>
+                <tr>
+                  <td>Visual</td>
+                </tr>
+                <tr>
+                  <td>Hash totals</td>
+                </tr>
+                <tr>
+                  <td>Double Data entry</td>
+                </tr>
+                <tr>
+                  <td>Control Totals</td>
+                </tr>
+                <tr>
+                  <td>Parity</td>
+                </tr>
+                <tr>
+                  <td>Checksum</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="blank-row"></th>
+                  <th class="col-1">Validation</th>
+                  <th class="col-2">Verification</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <u>Checks</u> data entered is of the <u>right type</u>
+                  </td>
+                  <td>Yes</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td><u>Checks</u> data entered is <u>correct</u></td>
+                  <td>No</td>
+                  <td>Yes</td>
+                </tr>
+                <tr>
+                  <td><u>Ensures</u> data entered is <u>correct</u></td>
+                  <td>No</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td>Allows data to be stored in the <u>same format</u></td>
+                  <td>Yes</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td>Takes <u>additional time</u> to enter data</td>
+                  <td>No</td>
+                  <td>Yes</td>
+                </tr>
+                <tr>
+                  <td>
+                    Needs <u>Error message</u> to show data is wrong & invalid
+                  </td>
+                  <td>Yes</td>
+                  <td>No</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="data-processing">
+        <div class="content-header"><h2>Data Processing</h2></div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong> Real Time </strong>
+            <div class="definition-text">
+              <p>Data input processed asap and outputs generated.</p>
+            </div>
+          </div>
+          <div class="simple-table">
+            <h3>Real time</h3>
+            <table>
+              <tr>
+                <td>Microprocessor controlled systems</td>
+              </tr>
+              <tr>
+                <td>Greenhouses</td>
+              </tr>
+              <tr>
+                <td>CHS</td>
+              </tr>
+              <tr>
+                <td>Burglar Alarms</td>
+              </tr>
+              <tr>
+                <td>Traffic Lights</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="definition-box definition-box-special">
+            <strong> Batch </strong>
+            <div class="definition-text">
+              <p>
+                All operations and transactions are stored in a long-queue &
+                <span class="highlight blue-azure">
+                  processed at a later date without user interaction </span
+                >. eg: credit card transactions during the day
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Batch File Type</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Master File</strong></td>
+                  <td>
+                    Stores <strong>all information</strong> on a specific topic:
+                    <ul>
+                      <li>Product name</li>
+                      <li>Customer ID</li>
+                      <li>Date Of Purchase</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Transaction File</strong></td>
+                  <td>
+                    <strong>Updates</strong> the master file with new
+                    information:
+                    <ul>
+                      <li>New Customer Sign Ups</li>
+                      <li>Upgraded Product Inventory</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Error File</strong></td>
+                  <td>
+                    <strong>Stores errors</strong> from the Transaction file:
+                    <ul>
+                      <li>Failed Product Purchases</li>
+                      <li>Failed Customer sign ups</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thread>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thread>
+              <tbody>
+                <tr>
+                  <td>&DownArrow; Cost , Automated process</td>
+                  <td>Data processed at later date : Delay</td>
+                </tr>
+                <tr>
+                  <td>Can be scheduled to process at low traffic times</td>
+                  <td>
+                    Only data of same type is processed (identical process
+                    applied to entire data)
+                  </td>
+                </tr>
+                <tr>
+                  <td>Automated: no human error involved</td>
+                  <td>Error's corrected after entire process is complete</td>
+                </tr>
+                <tr>
+                  <td>Fewer repetitive tasks for Human operators</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="definition-box definition-box-special">
+            <strong> Online </strong>
+            <div class="definition-text">
+              <p>
+                <span class="highlight blue-azure"> real-time processing </span>
+                for online websites. Transactions are processed in order eg:
+                Airline booking
+              </p>
+            </div>
+          </div>
+
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Online Payments</td>
+              </tr>
+              <tr>
+                <td>EFT's</td>
+              </tr>
+              <tr>
+                <td>Automatic Stock Control</td>
+              </tr>
+              <tr>
+                <td>B2B</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>

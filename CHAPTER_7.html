@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 7</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_7.html" class="nav-link active-link">
+                  Chapter 7</a
+                >
+                <div class="p-c--content">
+                  <a href="#components-of-expert-system">
+                    Components
+                  </a>
+                  <br />
+                  <a href="#user-interface"> Applications </a>
+                  <br />
+                  <a href="#backward-forward-chaining">Chaining </a>
+                  <br />
+                  
+                  <a href="#advantages-disadvantages"> Advantages </a>
+                  <br />
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="content chapter-header" id="components-of-expert-system">
+        <h1>CHAPTER 7: Expert Systems</h1>
+      </section>
+      <section class="content">
+        <div class="content-header">
+          <h2>Components of an Expert System</h2>
+        </div>
+        <div class="content-box">
+
+          <div class="definition-box">
+            <strong>Expert System</strong>
+            <div class="definition-text">
+              <p>A computer system that emulates the <span class="highlight blue-azure">decision-making ability</span> of a human expert.</p>
+            </div>
+          </div>
+
+          <div class="standard-table term-table">
+            <h3>User Interface</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">UI</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Function</td>
+                  <td>The method by which the user interacts with the system.</td>
+                </tr>
+                <tr>
+                  <td>Input methods</td>
+                  <td>Can include keyboards (text query boxes), touch screens, or button menus for selecting options.</td>
+                </tr>
+                <tr>
+                  <td>Role</td>
+                  <td>Prompts the user for data/input, displays output, and can connect to hardware like printers.</td>
+                </tr>
+                <tr>
+                  <td>Importance</td>
+                  <td>A well-designed interface means users don't need programming knowledge to use the system.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="knowledge-base">Knowledge Base</h3>
+          <div class="definition-box">
+            <strong>Knowledge Base</strong>
+            <div class="definition-text">
+              <p>
+                The knowledge base is a database of related information about a
+                particular subject.
+              </p>
+            </div>
+          </div>
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Factual Knowledge</th>
+                  <th class="col-2">Heuristic Knowledge</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Information that is widely shared and agreed upon by experts in the field.</td>
+                  <td>Knowledge based on personal experience, practice, and “rules of thumb” reasoning.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="simple-table">
+            <h3>Key Sub-components</h3>
+            <table>
+              <tr>
+                <td>
+                  <div class="hover-box">
+                    <span class="h-b--trigger">Database of Facts</span>
+                    <div class="h-b--content">
+                      <p>
+                        The stored information gathered from interviews with experts.
+                      </p>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="hover-box">
+                    <span class="h-b--trigger">Rules Base</span>
+                    <div class="h-b--content">
+                      <p>
+                        A set of rules used to produce a decision. These follow an IF... THEN... structure and can use Boolean operators (AND, OR).
+                      </p>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="hover-box">
+                    <span class="h-b--trigger">Knowledge Base Editor</span>
+                    <div class="h-b--content">
+                      <p>
+                        Software that allows the knowledge base to be updated, edited, or added to, ensuring the system remains current.
+                      </p>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="standard-table term-table">
+              <h3 id="inference-engine">Inference Engine</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th class="col-1">Part</th>
+                    <th class="col-2">Details</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Function</td>
+                    <td>The "processing" part of the system that makes judgments and reasoning.</td>
+                  </tr>
+                  <tr>
+                    <td>Mechanism</td>
+                    <td>Uses the knowledge base and user responses to follow a line of logic.</td>
+                  </tr>
+                  <tr>
+                    <td>Process</td>
+                    <td>Asks the user questions and matches answers against the rules base to reach a final result or conclusion.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="standard-table term-table">
+              <h3 id="explanation-system">Explanation System</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th class="col-1">Part</th>
+                    <th class="col-2">Details</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Purpose</td>
+                    <td>Provides transparency to the user.</td>
+                  </tr>
+                  <tr>
+                    <td>Function</td>
+                    <td>Explains the reasoning process when the system's conclusion is not obvious.</td>
+                  </tr>
+                  <tr>
+                    <td>Output</td>
+                    <td>Shows how the specific output or decision was reached by the system.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="applications-of-expert-systems">
+        <div class="content-header">
+          <h2>Applications of Expert Systems</h2>
+        </div>
+        <div class="content-box">
+          <div class="standard-table term-table">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="col-1">Medical Diagnosis</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> The user (doctor/patient) inputs symptoms into the User Interface.</li>
+                      <li><strong>Reasoning:</strong> The Inference Engine compares symptoms against a Knowledge Base of diseases and medical facts using "IF... THEN" rules.</li>
+                      <li><strong>Output:</strong> Suggests possible illnesses and recommends treatments or further tests.</li>
+                      <li><strong>Benefit:</strong> Provides a second opinion and assists remote areas where specialists are unavailable.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Car Engine Fault Diagnosis</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> User inputs mechanical symptoms (e.g., "engine stalling").</li>
+                      <li><strong>Reasoning:</strong> Uses Heuristic Knowledge (rules of thumb from experienced mechanics) to narrow down the fault.</li>
+                      <li><strong>Output:</strong> Identifies the faulty component (e.g., fuel pump) and provides repair instructions.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Financial Planning & Investment Analysis</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> Users input goals, salary, age, and risk tolerance.</li>
+                      <li><strong>Reasoning:</strong> System analyzes market trends and historical data in the Knowledge Base.</li>
+                      <li><strong>Output:</strong> Delivers a tailored investment strategy (e.g., "Buy 20% Stocks, 80% Bonds").</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Insurance Planning Advice</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> Collects assets, health, and family history.</li>
+                      <li><strong>Reasoning:</strong> Evaluates risk using actuarial data (probability statistics).</li>
+                      <li><strong>Output:</strong> Recommends coverage options and calculates premiums.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Plant and Animal Identification</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> User provides physical characteristics (leaf shape, color, number of legs).</li>
+                      <li><strong>Reasoning:</strong> Uses classification-tree logic to match characteristics against the Knowledge Base.</li>
+                      <li><strong>Output:</strong> Identifies the species and provides biological information.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Scheduling Routes for Delivery Vehicles</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> Inputs include delivery locations, vehicle capacity, and time windows.</li>
+                      <li><strong>Reasoning:</strong> Uses algorithms to calculate the most efficient path while accounting for traffic and distance.</li>
+                      <li><strong>Output:</strong> Produces a route map and schedule that minimizes fuel cost and delivery time.</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Mineral Prospecting</td>
+                  <td>
+                    <ul>
+                      <li><strong>Process:</strong> Inputs geological data (soil samples, GPS coordinates, seismic readings).</li>
+                      <li><strong>Reasoning:</strong> Compares data with a Knowledge Base of known mineral/oil deposit profiles.</li>
+                      <li><strong>Output:</strong> Predicts the likelihood of finding minerals, reducing unnecessary drilling costs.</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="content" id="backward-forward-chaining">
+        <div class="content-header">
+          <h2>Backward and Forward Chaining</h2>
+        </div>
+        <div class="content-box">
+          <p>The Inference Engine uses these two methods to simulate human reasoning using IF...THEN constructs.</p>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Backward Chaining</th>
+                  <th class="col-2">Forward Chaining</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="highlight green-yellow"
+                          >Goal-driven</span
+                        > reasoning. <br> [ Dependant on a desired goal ]</td>
+                  <td><span class="highlight green-yellow"
+                          >Data-driven</span
+                        > reasoning.  <br> [ Dependant on data provided ]</td>
+                </tr>
+                <tr>
+                  <td>Used when the possible outcomes are limited and clearly defined.</td>
+                  <td>Used when the problem is open-ended and the outcome is not initially clear.</td>
+                </tr>
+                <tr>
+                  <td>Starts with a specific goal and works backward by breaking the goal into smaller sub-goals.</td>
+                  <td>Takes user input and moves forward through rules, asking for additional data until a conclusion can be reached.</td>
+                </tr>
+                <tr>
+                  <td>To reach "Progress to Stage 5," the system checks whether "Key collected" AND "Boss defeated" are true.</td>
+                  <td>Doctor inputs "Patient age > 65." The system then asks about "Mobility needs" and advances toward a diagnosis.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <img src="Imgs/Chp_7/Backward Chaining.png" alt="Backward Chaining Diagram" class="diagram" width="100%" />
+                  </td>
+                  <td>
+                    <img src="Imgs/Chp_7/Forward Chaining.png" alt="Forward Chaining Diagram" class="diagram" width="100%" />
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="ai-social-media">
+        <div class="content-header">
+          <h2>Artificial Intelligence in Social Media</h2>
+        </div>
+        <div class="content-box">
+          
+
+          <div class="standard-table term-table">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="col-1">Behavioral Tracking</td>
+                  <td>AI monitors user behavior, including: videos viewed, group memberships, and adverts clicked.</td>
+                </tr>
+                <tr>
+                  <td class="col-1">Content Manipulation</td>
+                  <td>The AI uses this data to filter and change the content a user sees.</td>
+                </tr>
+                <tr>
+                  <td class="col-1">Impact on Decision Making</td>
+                  <td>Echo chambers can form by showing only certain viewpoints; AI can also be used to influence real-world decisions (e.g., political or purchasing choices).</td>
+                </tr>
+                <tr>
+                  <td class="col-1">Risks</td>
+                  <td>Presentation of false or misleading information and potential for mass psychological manipulation by showing only one side of an argument.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" id="advantages-disadvantages">
+        <div class="content-header">
+          <h2>Advantages and Disadvantages</h2>
+        </div>
+        <div class="content-box">
+          
+          
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Provides answers to questions that are outside the user's current knowledge base.</td>
+                  <td>They lack human "common sense." Their responses are purely logical and may not be useful in nuanced or empathetic scenarios.</td>
+                </tr>
+                <tr>
+                  <td>Aids professionals by prompting them to consider or remember areas of knowledge they might have overlooked.</td>
+                  <td>They are only as good as the information provided. If there are errors in the rules or the data is outdated, the system will produce incorrect results.</td>
+                </tr>
+                <tr>
+                  <td>Produces consistent responses because every decision is arrived at through a structured, logical process.</td>
+                  <td>Very expensive to create and maintain; requires expensive consultation with experts and high-level technical skills to build and update.</td>
+                </tr>
+                <tr>
+                  <td>Can be used at any time; there is no need to wait for a human expert who may be unavailable.</td>
+                  <td>Cannot adapt well to "extraordinary" or new situations that aren't already programmed into the knowledge base.</td>
+                </tr>
+                <tr>
+                  <td>Can explain the logic behind a decision via the Explanation System, showing exactly how the result was reached.</td>
+                  <td>The knowledge base requires constant editing and updating to stay relevant, which is a resource-heavy process.</td>
+                </tr>
+                <tr>
+                  <td>Can often arrive at a complex solution or diagnosis much faster than a human would.</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>

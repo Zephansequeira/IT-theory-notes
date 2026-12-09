@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 2</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+
+        <div class="navigation">
+          <div class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_2.html" class="nav-link active-link"
+                  >Chapter 2</a
+                >
+
+                <div class="p-c--content">
+                  <a href="#mainframe-supercomputers">
+                    Mainframe & Supercomputers</a
+                  >
+                  <br />
+                  <a href="#system-software"> System Software</a>
+                  <br />
+                  <a href="#utility-software"> Utility Software</a>
+                  <br />
+                  <a href="#user-interfaces"> User Interfaces</a>
+                  <br />
+                </div>
+              </div>
+            </li>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Chapter Header -->
+      <section class="content chapter-header">
+        <h1>CHAPTER 2: Hardware & Software</h1>
+      </section>
+
+      <!-- Mainframe & Supercomputers -->
+      <section class="content" id="mainframe-supercomputers">
+        <div class="content-header">
+          <h2>Mainframe & Supercomputers</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Mainframe</strong>
+            <div class="definition-text">
+              <p>
+                Large computer with
+                <span class="highlight blue-azure">multiple terminals</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="definition-box">
+            <strong>Supercomputer</strong>
+            <div class="definition-text">
+              <p>
+                Large computer capable of
+                <span class="highlight blue-azure">parallel processing</span> to
+                solve complex problems.
+              </p>
+            </div>
+          </div>
+
+          <div class="s-b-s">
+            <div class="s-b-s--box">
+              <h3>Characteristics</h3>
+              <div class="s-b-s--list">
+                <div class="two-grid-col">
+                  <div class="simple-table">
+                    <h3>Longevity</h3>
+                    <table>
+                      <tr>
+                        <td>Designed to last for 20 years</td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Security</h3>
+                    <table>
+                      <tr>
+                        <td>Multi-layer security :</td>
+                      </tr>
+                      <tr>
+                        <td>&RightArrow; Identifying users</td>
+                      </tr>
+                      <tr>
+                        <td>&RightArrow; authentication</td>
+                      </tr>
+                      <tr>
+                        <td>&RightArrow; access control</td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Reliability</h3>
+                    <table>
+                      <tr>
+                        <td>
+                          Components can perform self-checks , self-recover from
+                          failure
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>Code is kept updated</td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Availability</h3>
+                    <table>
+                      <tr>
+                        <td>24/7 operating</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="hover-box">
+                            <span class="h-b--trigger"> Redundant </span>
+                            <div class="h-b--content">
+                              <p>
+                                spare components to take over if active
+                                components fail. <br />
+                                <span class="highlight green-yellow">
+                                  for Hardware Components
+                                </span>
+                              </p>
+                            </div>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Serviceability</h3>
+                    <table>
+                      <tr>
+                        <td>
+                          Components can be swapped while system is running.
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+                  <div class="simple-table">
+                    <h3>Fault Tolerance</h3>
+                    <table>
+                      <tr>
+                        <td>A server's resistance to failture</td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Volume</h3>
+                    <table>
+                      <tr>
+                        <td>
+                          <strong>Parallel processing</strong>
+                          &RightArrow; Processes large amounts of data
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <div class="simple-table">
+                    <h3>Other:</h3>
+                    <table>
+                      <tr>
+                        <td>Heat maintenance</td>
+                      </tr>
+                      <tr>
+                        <td>Number of processors</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="hover-box">
+                            <span class="h-b--trigger">
+                              Performance metrics
+                            </span>
+                            <div class="h-b--content">
+                              <p>
+                                <span class="highlight green-yellow">
+                                  MFLOPS
+                                </span>
+                                : More accurate (millions) <br />
+                                <span class="highlight green-yellow">
+                                  FLOPS
+                                </span>
+                                : Floating point instructions per second.
+                              </p>
+                            </div>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Reliable, available, and serviceable <br />
+                    ( > regular computers )
+                  </td>
+                  <td>
+                    <strong>High cost</strong>
+                    &RightArrow; used by large organizations
+                  </td>
+                </tr>
+                <tr>
+                  <td>Scalable—processors and memory can be added.</td>
+                  <td>Requires a lot of space and temperature control.</td>
+                </tr>
+                <tr>
+                  <td>Designed to last 20 years.</td>
+                  <td>Specialist support staff required for maintenance.</td>
+                </tr>
+                <tr>
+                  <td>Stores and processes large amounts of data.</td>
+                  <td>Uses CLI &RightArrow; difficult to understand</td>
+                </tr>
+                <tr>
+                  <td>Multiple Operating systems used at once.</td>
+                  <td>
+                    Supercomputers Need external storage <br />
+                    drives (big data processing)
+                  </td>
+                </tr>
+                <tr>
+                  <td>Hardware failures are notified immediately.</td>
+                  <td class="blank-row"></td>
+                </tr>
+                <tr>
+                  <td>Terminals only require input/output devices.</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- System Software -->
+      <section class="content" id="system-software">
+        <div class="content-header"><h2>System Software</h2></div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>System Software</strong>
+            <div class="definition-text">
+              <p>
+                Required to run and manage computer
+                <span class="highlight blue-azure">hardware and software.</span>
+              </p>
+            </div>
+          </div>
+
+          <h3>Operating System</h3>
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <h3>Manages hardware and software resources:</h3>
+              <table>
+                <tr>
+                  <td>&RightArrow; Memory allocation</td>
+                </tr>
+                <tr>
+                  <td>&RightArrow; Opening & closing files</td>
+                </tr>
+                <tr>
+                  <td>&RightArrow; Security</td>
+                </tr>
+                <tr>
+                  <td>&RightArrow; Processor management</td>
+                </tr>
+              </table>
+            </div>
+            <div class="picture-container">
+              <img
+                src="Imgs/Chp_2/Operating_system.png"
+                alt="Operating system"
+              />
+            </div>
+          </div>
+
+          <h3>Device Drivers</h3>
+
+          <div class="definition-box definition-box-special">
+            <strong> Device Drivers </strong>
+            <div class="definition-text">
+              <p>
+                A software that comes with an
+                <span class="highlight blue-azure"> external </span>
+                hardware component and sends
+                <span class="highlight blue-azure">
+                  customised instructions
+                </span>
+                to the specific component.(e.g., mouse, printer)
+              </p>
+            </div>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <table>
+                <h3>Operate external Hardware:</h3>
+                <tr>
+                  <td>Display graphics on screen (graphic card)</td>
+                </tr>
+                <tr>
+                  <td>User can use printer options</td>
+                </tr>
+              </table>
+            </div>
+            <div class="picture-container">
+              <img src="Imgs/Chp_2/device_driver.png" alt="device driver " />
+            </div>
+          </div>
+
+          <h3>Translators</h3>
+
+          <div class="definition-box definition-box-special">
+            <strong> Translators </strong>
+            <div class="definition-text">
+              <p>
+                A translator translates a program written in a high-level
+                <span class="highlight blue-azure"> programming language</span>
+                into
+                <span class="highlight blue-azure"> machine code</span>
+                &RightArrow; computer understands.
+              </p>
+            </div>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <h3>Compiler</h3>
+              <table>
+                <tr>
+                  <td>
+                    Translates
+                    <strong>entire</strong>
+                    high-level program &RightArrow; machine code.
+                  </td>
+                </tr>
+                <tr>
+                  <td>C++</td>
+                </tr>
+                <tr>
+                  <td>Java</td>
+                </tr>
+              </table>
+            </div>
+            <div class="picture-container">
+              <img src="Imgs/Chp_2/Compiler.png" alt="Compiler" />
+            </div>
+
+            <div class="simple-table">
+              <h3>Interpreter</h3>
+              <table>
+                <tr>
+                  <td>
+                    Translates code
+                    <span><strong> line-by-line </strong></span> .
+                  </td>
+                </tr>
+                <tr>
+                  <td>Python interpretors</td>
+                </tr>
+              </table>
+            </div>
+            <div class="picture-container">
+              <img src="Imgs/Chp_2/interpreter.png" alt=" Interpreter " />
+            </div>
+
+            <div class="simple-table">
+              <h3>Cross-Compiler</h3>
+              <table>
+                <tr>
+                  <td>Generates executables for different OS.</td>
+                </tr>
+                <tr>
+                  <td>For microcontrollers</td>
+                </tr>
+              </table>
+            </div>
+            <div></div>
+
+            <div class="simple-table">
+              <h3>Linker</h3>
+              <table>
+                <tr>
+                  <td>Combines multiple object files into one executable.</td>
+                </tr>
+              </table>
+            </div>
+            <div class="picture-container">
+              <img src="Imgs/Chp_2/Linkers.png" alt=" Linkers " />
+            </div>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Compiler</th>
+                  <th class="col-2">Interpreter</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Translates source code into object code all at once</td>
+                  <td>Translates source code into object code line-by-line.</td>
+                </tr>
+                <tr>
+                  <td>Compiled object code Only works on OS Compiled for.</td>
+                  <td>Interpreter's object code works on multiple OS</td>
+                </tr>
+                <tr>
+                  <td>
+                    Object code &RightArrow; executed &RightArrow; no delay
+                  </td>
+                  <td>
+                    Object code has to be generated &RightArrow; more time
+                  </td>
+                </tr>
+                <tr>
+                  <td>Can take a long time, bad for on-the-fly testing.</td>
+                  <td>
+                    Only required code interpreted, efficient for on-the-fly
+                    testing.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Errors are reported after compilation completed.</td>
+                  <td>
+                    Errors are reported as they are found during interpretation.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Source code runs smoothly .</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Types of Software for different tasks (choose)</td>
+                  <td>Hard to fit an exact fit (software)</td>
+                </tr>
+                <tr>
+                  <td>
+                    Multiple software optons from companies -- Cost differs
+                    (Microsoft & Google)
+                  </td>
+                  <td>
+                    Research needed &RightArrow; right software &RightArrow; low
+                    cost
+                  </td>
+                </tr>
+                <tr>
+                  <td>You can remove and update software</td>
+                  <td>
+                    System Software &RightArrow; kept
+                    <strong>updated</strong> (security, new features)
+                  </td>
+                </tr>
+                <tr>
+                  <td>System software (free) in-built eg:windows</td>
+                  <td>System software &RightArrow; very expensive to buy</td>
+                </tr>
+                <tr>
+                  <td>
+                    The range of
+                    <strong>system software</strong> (install utility
+                    software, install device drivers, customise layout/themes)
+                    allows you to customise your device to your specific needs.
+                  </td>
+                  <td>
+                    Free system software won't support and function all your
+                    needs
+                  </td>
+                </tr>
+                <tr>
+                  <td class="blank-row"></td>
+                  <td>
+                    Technical understanding needed to pick right software.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Utility Software -->
+      <section class="content" id="utility-software">
+        <div class="content-header"><h2>Utility Software</h2></div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong> Utility Software</strong>
+            <div class="definition-text">
+              <p>
+                A system software that performs
+                <span class="highlight blue-azure"> maintainence checks </span>
+                on the computer.
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <tr>
+                <td class="col-1"><strong>Anti-virus</strong></td>
+                <td>Scans & protects against malware</td>
+              </tr>
+              <tr>
+                <td class="col-1"><strong>Backup</strong></td>
+                <td>Creates redundant storage copies.</td>
+              </tr>
+              <tr>
+                <td class="col-1"><strong> **Data Compression</strong></td>
+                <td>Reduces file size for storage & transfer</td>
+              </tr>
+              <tr>
+                <td class="col-1"><strong> **Disk Defragmentation</strong></td>
+                <td>Organizes fragmented files.</td>
+              </tr>
+              <tr>
+                <td class="col-1"><strong>**Formatting </strong></td>
+                <td>Prepares disk for data storage (low & high level)</td>
+              </tr>
+              <tr>
+                <td class="col-1"><strong>**File Management </strong></td>
+                <td>Organizes files and directories</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Types of Software -->
+      <section class="content">
+        <div class="content-header"><h2>Types of Software</h2></div>
+        <div class="content-box">
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Type of Software</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Custom-written</strong></td>
+                  <td>
+                    Software made for specific client needs (e.g., Tesla
+                    autopilot system)
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Off-the-shelf</strong></td>
+                  <td>
+                    Pre-made general-purpose software (e.g., MS Word, Excel,
+                    PowerPoint)
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Proprietary</strong></td>
+                  <td>
+                    Sold under license or subscription (e.g., Adobe Photoshop)
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Open-source</strong></td>
+                  <td>Free to use &amp; modify (e.g., WordPress)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Custom-written software</th>
+                  <th class="col-2">Off-the-shelf software</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    $$$ Expense &RightArrow; software development paid by client
+                  </td>
+                  <td>
+                    $ Cost &RightArrow; software development expense shared
+                    between buyers (mass audience)
+                  </td>
+                </tr>
+                <tr>
+                  <td>&uparrow; Time to develop software (client wait-list)</td>
+                  <td>Immediately available for use by client</td>
+                </tr>
+                <tr>
+                  <td>
+                    Requirements of clients are met: <br />
+                    &check; features missing <br />
+                    &check; No unnecessary features <br />
+                  </td>
+                  <td>
+                    Client could require more additional features <br />
+                    &cross; all features available <br />
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Software is compatible with existing.... of client <br />
+                    &check; hardware <br />
+                    &check; software <br />
+                  </td>
+                  <td>
+                    Software may not be compatible with existing hardware,
+                    software of the customer.
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    New software &RightArrow; (+) bugs while using by client
+                  </td>
+                  <td>
+                    Used before &RightArrow; (-) buges; more bugs are tested and
+                    solved. 100k + users
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Client has access to support from the company that developed
+                    the software.
+                  </td>
+                  <td>
+                    Customers have support from a range of sources &RightArrow;
+                    telephone support, youtube tutorials
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- User Interfaces -->
+      <section class="content" id="user-interfaces">
+        <div class="content-header"><h2>User Interfaces</h2></div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong> User Interface </strong>
+            <div class="definition-text">
+              <p>
+                Allows the user to
+                <span class="highlight blue-azure"> interact </span> with the
+                computer system.
+              </p>
+            </div>
+          </div>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Interface</th>
+                  <th class="col-2">Key Features</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Command Line</strong></td>
+                  <td>
+                    <ul>
+                      <li>Code-based</li>
+                      <li>Memory efficient</li>
+                      <li>Time consuming</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Graphical</strong></td>
+                  <td>
+                    <ul>
+                      <li>Graphics based</li>
+                      <li>WIMP interface</li>
+                      <li>Modern PCs</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Gesture</strong></td>
+                  <td>
+                    Hand/facial gestures (e.g., Vision Pro).
+                    <ul>
+                      <li>Limited movement area</li>
+                      <li>Tracking issues</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Dialogue</strong></td>
+                  <td>
+                    Voice-based (e.g., Alexa).
+                    <ul>
+                      <li>Voice recognition challenges</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table multiple_pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">User interface</th>
+                  <th class="col-2">Advantages</th>
+                  <th class="col-3">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">Command line interface</td>
+                  <td>
+                    &check; Quick to use<br />
+                    &check; Simple & cheap to design<br />
+                    &check; Low memory usage (prints text on screen, no
+                    graphics)
+                  </td>
+                  <td>
+                    &cross; Needs specialist knowledge<br />
+                    &cross; Difficult to navigate by commands<br />
+                    &cross; Format and layouts are difficult to design
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Graphical user interface</td>
+                  <td>
+                    &check; Easy to follow.<br />
+                    &check; Suitable for non-programmers<br />
+                    &check; Uses colours and layouts to represent things.
+                  </td>
+                  <td>
+                    &cross; Time-consuming to design<br />
+                    &cross; Requires more resource (for example,
+                    &nbsp;&nbsp;&nbsp; graphics card).
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Dialogue interface</td>
+                  <td>
+                    &check; Simple to use.<br />
+                    &check; Uses natural language.<br />
+                    &check; No specific commands to learn.
+                  </td>
+                  <td>
+                    &cross; Won't recognize voices , languages<br />
+                    &cross; Training need to operate<br />
+                    &cross; No graphics to display<br />
+                    &cross; Less suitable for users with disabilities
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">Gesture-based interface</td>
+                  <td>
+                    &check; No language barrier's<br />
+                    &check; Easy to learn body movement<br />
+                    &check; No commands to learn.
+                  </td>
+                  <td>
+                    &cross; Not recognizemovements<br />
+                    &cross; Gestures need to be learnt<br />
+                    &cross; Users with disabilities<br />
+                    &cross; calibration to detect movements accurately.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Windows</strong></td>
+                  <td>
+                    An area of the screen devoted to a specific task, eg: a
+                    software application, a file
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Icons</strong></td>
+                  <td>
+                    An image used to represent a program, file or task. The icon
+                    can be selected to open the program, file or task.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Menus</strong></td>
+                  <td>
+                    Menus are words on the screen that represent a list of
+                    options that can be expanded into further sub-menus.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Pointers</strong></td>
+                  <td>
+                    Representing movement from a pointing device; eg: mouse. The
+                    pointer is also used to select and manipulate objects on the
+                    screen.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>© 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>
