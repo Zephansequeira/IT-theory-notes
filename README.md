@@ -17,3 +17,4 @@ While studying the subject myself, I noticed there weren't many ready-to-use not
 
 https://github.com/user-attachments/assets/05197695-9c7c-40d7-83b9-3932397f967c
 
+The (updated) Live version is available at : https://it-theory-notes.netlify.app/
