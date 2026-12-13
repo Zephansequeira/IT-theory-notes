@@ -62,6 +62,10 @@
     font-size: 1.4rem;
   }
 
+  .simple-table.three-quarter {
+    max-width: 100%;
+  }
+
   .term-table td li {
     font-size: 1.4rem;
   }
@@ -120,12 +124,23 @@
   .picture-container {
     margin: 2.5rem 1.5rem;
   }
+  .picture-container.three-quarter {
+    max-width: 100%;
+    margin: 2rem 0;
+  }
+  .picture-container.three-quarter img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+  }
 
   /* Side-by-Side Box's */
   .navigation .logo {
-    width: 25%;
-    height: 15%;
-    margin-right: 0.7rem;
+    width: 3.4rem;
+    height: 3.4rem;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-right: 0.8rem;
   }
 
   /* Navigation */
@@ -201,10 +216,9 @@
 
   nav {
     display: grid;
-    grid-template-columns: 40% 60%;
-    gap: 0.5rem;
+    grid-template-columns: max-content 1fr;
+    gap: 1rem;
     padding: 0;
-    margin-left: -1rem;
   }
   .main-nav {
     display: grid;
@@ -228,7 +242,8 @@
   }
 
   .navigation h1 {
-    font-size: 1.8rem;
+    font-size: clamp(1.5rem, 4.2vw, 1.8rem);
+    white-space: nowrap;
   }
 
   /* Definition Box */

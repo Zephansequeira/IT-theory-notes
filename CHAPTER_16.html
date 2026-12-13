@@ -1,0 +1,1820 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 16</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_16.html" class="nav-link active-link"
+                  >Chapter 16</a
+                >
+                <div class="p-c--content">
+                  <a href="#stage-1-analysis">Stage 1: Analysis</a><br />
+                  <a href="#stage-2-design">Stage 2: Design</a><br />
+                  <a href="#stage-3-development-testing"
+                    >Stage 3: Development &amp; Testing</a
+                  ><br />
+                  <a href="#stage-4-implementation">Stage 4: Implementation</a
+                  ><br />
+                  <a href="#stage-5-documentation">Stage 5: Documentation</a
+                  ><br />
+                  <a href="#stage-6-evaluation"
+                    >Stage 6: Evaluation &amp; Maintenance</a
+                  ><br />
+                  <a href="#methods-of-software-development"
+                    >Methods of Software Development</a
+                  ><br />
+                  <a href="#prototyping">Prototyping</a><br />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Chapter Header -->
+      <section class="content chapter-header" id="top">
+        <h1>CHAPTER 16: System Life Cycle</h1>
+      </section>
+
+      <!-- Stage 1: Analysis -->
+      <section class="content" id="stage-1-analysis">
+        <div class="content-header">
+          <h2>Stage 1: Analysis</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Analysis</strong>
+            <div class="definition-text">
+              <p>
+                Process of researching a given situation and finding out
+                requirements.
+              </p>
+            </div>
+          </div>
+
+          <h3>Methods of Gathering Data</h3>
+
+          <h4>1. Questionnaires</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Have multiple-choice options or text space</td>
+              </tr>
+              <tr>
+                <td>Information is required from a large number of users</td>
+              </tr>
+              <tr>
+                <td>
+                  Data from online questionnaires can be immediately analysed by
+                  computing
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Less expensive</strong> than other forms</td>
+              </tr>
+              <tr>
+                <td>
+                  (Online) further questions can be customized based on
+                  responses to previous questions
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Can be anonymous &RightArrow; cannot follow up with
+                    applicants
+                  </td>
+                </tr>
+                <tr>
+                  <td>Returned incomplete or with missing data</td>
+                </tr>
+                <tr>
+                  <td>If anonymous, people can be dishonest or biased</td>
+                </tr>
+                <tr>
+                  <td>Questions cannot be customized for people</td>
+                </tr>
+                <tr>
+                  <td>Cannot read body language or visual cues of people</td>
+                </tr>
+                <tr>
+                  <td>
+                    People with physical disabilities may not be able to answer
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    No proof if person received help when answering &RightArrow;
+                    affects quality of answer
+                  </td>
+                </tr>
+                <tr>
+                  <td>Inefficient for a <strong>small sample size</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>2. Interviews</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  A direct conversation between the interviewee and the
+                  interviewer
+                </td>
+              </tr>
+              <tr>
+                <td>Can be structured (list of questions) or unstructured</td>
+              </tr>
+              <tr>
+                <td>
+                  Can include objective questions (yes / no) or descriptive
+                  questions
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ask follow-up questions</td>
+                  <td>Not suitable for a <strong>large sample size</strong></td>
+                </tr>
+                <tr>
+                  <td>Deal with complex topics requiring heavy discussion</td>
+                  <td>Time-consuming</td>
+                </tr>
+                <tr>
+                  <td>
+                    Easier for people not having time to complete questionnaires
+                  </td>
+                  <td>Requires space to set up</td>
+                </tr>
+                <tr>
+                  <td>Easier for people with physical disabilities</td>
+                  <td>Requires availability of both at required time</td>
+                </tr>
+                <tr>
+                  <td>
+                    Interviewee can elaborate on answers &RightArrow; minimal
+                    misunderstanding
+                  </td>
+                  <td>Quality of data depends on skill of interviewer</td>
+                </tr>
+                <tr>
+                  <td class="blank-row"></td>
+                  <td>
+                    Information needs to be transcribed to a format used for
+                    analysis by computer applications
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>3. Observation</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Information gathered by observing employees</td>
+              </tr>
+              <tr>
+                <td>
+                  Understanding working of system by watching people work on it
+                </td>
+              </tr>
+              <tr>
+                <td>Can be done using cameras or physically being there</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>First-hand experience of how current system works</td>
+                  <td>
+                    Under pressure of someone watching, employees might make
+                    more mistakes or hide mistakes
+                  </td>
+                </tr>
+                <tr>
+                  <td>Quick understanding</td>
+                  <td>Observers can hinder employees' work</td>
+                </tr>
+                <tr>
+                  <td>Can measure time taken by employees to complete tasks</td>
+                  <td>Time-consuming for observers</td>
+                </tr>
+                <tr>
+                  <td>Shows problems not fully documented</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>4. Document Analysis</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Understand how data moves through a system</td>
+              </tr>
+              <tr>
+                <td>The type of data can be understood at every step</td>
+              </tr>
+              <tr>
+                <td>
+                  <em>Limitation:</em> Data not present in documents is missed
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Specifications</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Specification</th>
+                  <th class="col-2">Details &amp; Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>User Requirements Specification</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Details about what the new system will do</li>
+                      <li>
+                        An agreement between the client and developer:
+                        <ul>
+                          <li>
+                            Client cannot demand additional features not listed
+                            in the specification
+                          </li>
+                          <li>
+                            Developer cannot claim to have finished without
+                            completing the system
+                          </li>
+                        </ul>
+                      </li>
+                      <li>Used in the system specification</li>
+                      <li>Used for the final evaluation of the system</li>
+                      <li>
+                        Decides where the system fits in the client's business
+                      </li>
+                      <li>
+                        Specifies how it solves problems in the current system
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>System Specification</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Details of the
+                        <strong>functionality and behaviour</strong> of the
+                        system
+                      </li>
+                      <li>Data to be used by the system</li>
+                      <li>Used by developers when building the system</li>
+                      <li>Technical terms defined</li>
+                      <li>Overview of the system</li>
+                      <li>Hardware and software requirements are specified</li>
+                      <li>Details of features and functions to be included</li>
+                      <li>Security, authentication, and user interface</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Design Specification</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        How a system works, looks, and how the user interacts
+                        with it
+                      </li>
+                      <li>Used by developers</li>
+                      <li>
+                        Ensures the final product runs in the
+                        <strong>client's computer environment</strong>
+                      </li>
+                      <li>
+                        Data-flow diagrams and system flowcharts created (shows
+                        flow of control at each stage of the system)
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage 2: Design -->
+      <section class="content" id="stage-2-design">
+        <div class="content-header">
+          <h2>Stage 2: Design</h2>
+        </div>
+        <div class="content-box">
+          <div class="simple-table">
+            <h3>Status</h3>
+            <table>
+              <tr>
+                <td>Work in progress &mdash; notes to be added later.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage 3: Development & Testing -->
+      <section class="content" id="stage-3-development-testing">
+        <div class="content-header">
+          <h2>Stage 3: Development &amp; Testing</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Development</strong>
+            <div class="definition-text">
+              <p>
+                Software developers begin writing the code for the project and
+                building the system components.
+              </p>
+            </div>
+          </div>
+
+          <div class="definition-box">
+            <strong>Testing</strong>
+            <div class="definition-text">
+              <p>
+                Run as software is developed to ensure the system works in
+                various scenarios without errors and meets the requirements
+                listed.
+              </p>
+            </div>
+          </div>
+
+          <h3>Test Plan</h3>
+          <div class="simple-table three-quarter">
+            <table>
+              <tr>
+                <td>Developers <strong>know</strong> what is to be tested</td>
+              </tr>
+              <tr>
+                <td>Tests whether the code works without errors</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Ensures</strong> the system being developed meets
+                  <strong>the user requirements</strong>
+                </td>
+              </tr>
+              <tr>
+                <td>Allows others to keep track of the development progress</td>
+              </tr>
+              <tr>
+                <td>
+                  Carries a <strong>set of instructions</strong> on how tests
+                  are to be conducted
+                </td>
+              </tr>
+              <tr>
+                <td>Sets the <strong>success criteria</strong> for testing</td>
+              </tr>
+              <tr>
+                <td>
+                  Documents the <strong>results</strong> of the tests, which can
+                  be used to make changes to the system
+                </td>
+              </tr>
+              <tr>
+                <td>Produces a final report after the testing</td>
+              </tr>
+              <tr>
+                <td>
+                  The <strong>resources</strong> required for testing are
+                  specified (hardware and software requirements)
+                </td>
+              </tr>
+              <tr>
+                <td>Test plans include the <strong>test strategy</strong></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="picture-container three-quarter">
+            <img
+              src="Imgs/Chp_16/test_plan.png"
+              alt="Test plan components diagram"
+            />
+          </div>
+
+          <h3>Test Data</h3>
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <h3>Overview</h3>
+              <table>
+                <tr>
+                  <td>Data used when carrying out tests on the system</td>
+                </tr>
+                <tr>
+                  <td>Confirms if system works as expected with results</td>
+                </tr>
+                <tr>
+                  <td>
+                    Represents the <strong>expected data</strong> of the system
+                    in real scenarios
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="simple-table">
+              <h3>Types of Test Data</h3>
+              <table>
+                <tr>
+                  <td>
+                    <strong>1. Invalid Data:</strong> Data not accepted by the
+                    system
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>2. Normal Data:</strong> Accepted and can be
+                    processed by the system
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>3. Abnormal Data:</strong> Rejected by the system
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>4. Extreme Data:</strong> At boundary of system
+                    limits
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>5. Blank / no data</strong></td>
+                </tr>
+                <tr>
+                  <td>
+                    <em>Types of data</em> are used to test how the system deals
+                    with each input
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <h3>Alpha and Beta Testing</h3>
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Alpha Testing</th>
+                  <th class="col-2">Beta Testing</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Carried out by employees of a company developing the system
+                  </td>
+                  <td>Carried out by clients using the system</td>
+                </tr>
+                <tr>
+                  <td>At developer's location</td>
+                  <td>At client's location</td>
+                </tr>
+                <tr>
+                  <td>Does not check for security and reliability</td>
+                  <td>Security and reliability are checked</td>
+                </tr>
+                <tr>
+                  <td>Can take a long time (in development stage)</td>
+                  <td>Shorter time duration</td>
+                </tr>
+                <tr>
+                  <td>System errors are immediately fixed by developers</td>
+                  <td>
+                    Reported to developers, who fix errors when
+                    <strong>new versions</strong> are released
+                  </td>
+                </tr>
+                <tr>
+                  <td>Carried out before beta testing</td>
+                  <td>Based on real-world scenarios</td>
+                </tr>
+                <tr>
+                  <td>Cannot test full functionality of system</td>
+                  <td>
+                    Testing ends when full functionality of system is tested by
+                    users (without errors)
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Requires a <strong>special testing environment</strong>
+                  </td>
+                  <td>Does not require a special testing environment</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>White Box and Black Box Testing</h3>
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">White Box Testing</th>
+                  <th class="col-2">Black Box Testing</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Internal working of system is known to the user</td>
+                  <td>
+                    Internal working of system is <strong>not</strong> known to
+                    the user
+                  </td>
+                </tr>
+                <tr>
+                  <td>Carried out by developers</td>
+                  <td>Not developers</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Low-level</strong> testing: code functionality,
+                    logic branches
+                  </td>
+                  <td>
+                    <strong>High-level</strong> testing: how system works at
+                    surface level
+                  </td>
+                </tr>
+                <tr>
+                  <td>Programming knowledge is required</td>
+                  <td>Not required</td>
+                </tr>
+                <tr>
+                  <td>System design details access needed</td>
+                  <td>
+                    System requirements specification access needed
+                    <br />(explains what inputs lead to which outputs)
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="standard-table multiple_pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Testing Method</th>
+                  <th class="col-2">Advantages</th>
+                  <th class="col-3">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>White Box</strong></td>
+                  <td class="col-2">
+                    &check; Code is tested in-depth before being released (no
+                    errors)<br />
+                    &check; Can be automated; tests run quickly to check for
+                    bugs and errors<br />
+                    &check; Immediately fix errors as found<br />
+                    &check; Fix code and make it more efficient
+                  </td>
+                  <td class="col-3">
+                    &cross; Costly: skilled programmers required<br />
+                    &cross; Does not find missing features
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Black Box</strong></td>
+                  <td class="col-2">
+                    &check; Tested by users who would use the system (not
+                    developers)<br />
+                    &check; Does not touch system code
+                  </td>
+                  <td class="col-3">
+                    &cross; Can miss errors or bugs in system<br />
+                    &cross; Not automated; system is manually tested by the
+                    user<br />
+                    &cross; Errors have to be reported to developers
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage 4: Implementation -->
+      <section class="content" id="stage-4-implementation">
+        <div class="content-header">
+          <h2>Stage 4: Implementation</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Implementation</strong>
+            <div class="definition-text">
+              <p>
+                System is deployed in its working environment and the new system
+                replaces the existing (old) system.
+              </p>
+            </div>
+          </div>
+
+          <h3>Methods of Implementation</h3>
+
+          <h4>1. Parallel Running</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  Both systems run together until the new system has no errors
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Allows comparison of both systems working</td>
+                  <td>More expensive to run both systems together</td>
+                </tr>
+                <tr>
+                  <td>If new system fails &RightArrow; less impact</td>
+                  <td>
+                    <strong>More effort</strong> to enter accurate information
+                    in both systems
+                  </td>
+                </tr>
+                <tr>
+                  <td>Old system can still be used</td>
+                  <td>
+                    Difficult to maintain both together; more time-consuming
+                  </td>
+                </tr>
+                <tr>
+                  <td>Employees get adjusted to new system over time</td>
+                  <td>New hardware is needed as new system takes up space</td>
+                </tr>
+                <tr>
+                  <td>
+                    Employees trained on new system while still familiar with
+                    old &RightArrow; not too much change
+                  </td>
+                  <td>Increases employee workload</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>2. Direct Changeover</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>The old system is completely replaced by the new system</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>New system is fully available</td>
+                  <td>Cannot go back to old system</td>
+                </tr>
+                <tr>
+                  <td>Must have been tested well</td>
+                  <td>Bugs need to be immediately sorted</td>
+                </tr>
+                <tr>
+                  <td>Installation takes less time</td>
+                  <td>If system fails, large impact on business</td>
+                </tr>
+                <tr>
+                  <td class="blank-row"></td>
+                  <td>Harder for employees to adjust quickly</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>3. Pilot Implementation</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  Old system in one part of the company is replaced with the new
+                  system
+                </td>
+              </tr>
+              <tr>
+                <td>By parts, the new system is implemented</td>
+              </tr>
+              <tr>
+                <td>
+                  Implementation in 2nd branch if 1st branch is successful
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A specific branch tests new features</td>
+                  <td>
+                    Complications communicating with other business sectors due
+                    to differences in systems
+                  </td>
+                </tr>
+                <tr>
+                  <td>In failure, less impact</td>
+                  <td>No backup for sector testing new system</td>
+                </tr>
+                <tr>
+                  <td>Gain feedback from small group and fix errors</td>
+                  <td>Longer to change completely</td>
+                </tr>
+                <tr>
+                  <td>Easier to train fewer employees</td>
+                  <td class="blank-row"></td>
+                </tr>
+                <tr>
+                  <td>Can experiment and refine system faster</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>4. Phased Implementation</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  Parts of the current system itself are replaced with new
+                  system parts
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Over a period of time, more parts are replaced until the
+                  entire current system is changed to new
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Employees only deal with one system</td>
+                  <td>Long time to implement</td>
+                </tr>
+                <tr>
+                  <td>Gradually get used to new system through training</td>
+                  <td>
+                    New system parts may not be compatible with other existing
+                    old system parts
+                  </td>
+                </tr>
+                <tr>
+                  <td>If new parts fail, older parts can be brought back</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage 5: Documentation -->
+      <section class="content" id="stage-5-documentation">
+        <div class="content-header">
+          <h2>Stage 5: Documentation</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Documentation</strong>
+            <div class="definition-text">
+              <p>Describes how a system is created and how to use it.</p>
+            </div>
+          </div>
+
+          <h3>Types of Documentation</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Documentation Type</th>
+                  <th class="col-2">Contents &amp; Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>Requirements Documentation</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Describes how a new system should function and carry out
+                        its purpose
+                      </li>
+                      <li>
+                        Shows stakeholders how new system will look and function
+                      </li>
+                      <li>
+                        <strong>Specific commands</strong> used by the system
+                        and its actions
+                      </li>
+                      <li>Security features and reliability</li>
+                      <li>Instructs developers on what to build</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Design Documentation</strong></td>
+                  <td>
+                    <ul>
+                      <li>Design specifications of system (looks)</li>
+                      <li>Intended users and product features</li>
+                      <li>Designs agreed by stakeholders</li>
+                      <li>Project deadlines</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>User Documentation</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Provides information to users about the system's
+                        features and how to use the system
+                      </li>
+                      <li>Instructions on installing the system</li>
+                      <li>Tips on system shortcuts</li>
+                      <li>
+                        Explanation of errors and solutions to potential
+                        problems
+                      </li>
+                      <li>
+                        Contains the <strong>purpose of the new system</strong>
+                      </li>
+                      <li>
+                        Lists the operating system and software required by the
+                        new system
+                      </li>
+                      <li>Environmental conditions for the new system</li>
+                      <li>
+                        <strong>Troubleshooting guide:</strong> how to deal with
+                        errors
+                      </li>
+                      <li>FAQ section (frequently asked questions)</li>
+                      <li>
+                        Online documentation can include videos and audio, along
+                        with a Q&amp;A section
+                      </li>
+                      <li>
+                        Reduces the need for users to be trained on features
+                      </li>
+                      <li>
+                        Time-consuming and requires skill to create the
+                        documentation
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Technical Documentation</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Explains parts of the system for future reference for
+                        those working on the system
+                      </li>
+                      <li>
+                        Explains working of system, functionality, code, logic
+                        structure, internal pathways, and maintenance guides
+                      </li>
+                      <li>
+                        Uses documents from analysis and design phases to
+                        explain intended purpose of system
+                      </li>
+                      <li>
+                        Includes <strong>system flowcharts</strong> and
+                        <strong>data flow diagrams</strong>
+                      </li>
+                      <li>
+                        Specifies <strong>programming languages</strong> used to
+                        develop the system and database structures
+                      </li>
+                      <li>
+                        Software and hardware along with input and output
+                        devices
+                      </li>
+                      <li>
+                        If a database management system, describes the
+                        relationships, tables, storage, fields, and conditions
+                      </li>
+                      <li>Contains <strong>test plans</strong></li>
+                      <li>
+                        <strong>Advantages:</strong>
+                        <ul>
+                          <li>
+                            Ways to solve technical issues users can use as a
+                            guide &RightArrow; reduces calls to company for
+                            assistance
+                          </li>
+                          <li>
+                            System disclaimer against damage done to system
+                          </li>
+                          <li>
+                            List of compatible devices or software with system
+                          </li>
+                          <li>Safety and security warnings</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage 6: Evaluation & Maintenance -->
+      <section class="content" id="stage-6-evaluation">
+        <div class="content-header">
+          <h2>Stage 6: Evaluation &amp; Maintenance</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Evaluation</strong>
+            <div class="definition-text">
+              <p>
+                Determines whether the system has met its intended purpose, set
+                by the user and developers.
+              </p>
+            </div>
+          </div>
+
+          <h3>Evaluating a New System</h3>
+          <div class="simple-table three-quarter">
+            <table>
+              <tr>
+                <td>
+                  Compare against 1. design specification and 2. system
+                  specification created at the start
+                </td>
+              </tr>
+              <tr>
+                <td>Check if new system meets success criteria set</td>
+              </tr>
+              <tr>
+                <td>Check if system follows current regulations</td>
+              </tr>
+              <tr>
+                <td>
+                  Determine if new system runs efficiently and saves time and
+                  resources
+                </td>
+              </tr>
+              <tr>
+                <td>Determine if the new system is easy to use by users</td>
+              </tr>
+              <tr>
+                <td>
+                  Feedback is gathered from users using questionnaires and
+                  interviews
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Compare with requirements specification to ensure all
+                  requirements have been met
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Safety of system is checked and compared against previous
+                  system (cyberattacks)
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Any errors and limitations of the new system are found, and
+                  the system life cycle begins again to fix these
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Maintenance</h3>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Ensure system functions smoothly throughout lifespan</td>
+              </tr>
+              <tr>
+                <td>Replace or update components that are defective</td>
+              </tr>
+              <tr>
+                <td>Details who will carry out the maintenance checks</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Maintenance Type</th>
+                  <th class="col-2">Description &amp; Examples</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>Perfective Maintenance</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Improving performance and adding new features</li>
+                      <li>
+                        Done due to feedback from users or changes in technology
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Corrective Maintenance</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Finding problems and errors in order to restore the
+                        system to its working condition:
+                        <ul>
+                          <li>Data corruption</li>
+                          <li>Design flaws</li>
+                          <li>Hardware failure</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Adaptive Maintenance</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Changes in system due to changes in environment:
+                        <ul>
+                          <li>Operating system</li>
+                          <li>New hardware</li>
+                          <li>Third-party services</li>
+                          <li>Storage methods</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Preventive Maintenance</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        <strong>Planned</strong> maintenance to fix issues with
+                        the system before the issue grows and results in a
+                        system failure
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Methods of Software Development -->
+      <section class="content" id="methods-of-software-development">
+        <div class="content-header">
+          <h2>Methods of Software Development</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Methods of Software Development</strong>
+            <div class="definition-text">
+              <p>Methods used in the development stage to produce software.</p>
+            </div>
+          </div>
+
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Method</th>
+                  <th class="col-2">Description &amp; Characteristics</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Agile</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Breaking down project into
+                        <strong>smaller stages</strong> to complete
+                      </li>
+                      <li>
+                        <strong>Iterating over</strong> tasks constantly to
+                        reduce errors and bugs
+                      </li>
+                      <li>
+                        <strong>Flexibility:</strong> can respond to changes
+                        requested by clients
+                      </li>
+                      <li>
+                        Fixes system issues and delivers software
+                        <strong>within a short period of time</strong>
+                      </li>
+                      <li>
+                        <strong>Collaboration</strong> between developers to
+                        complete parts of system
+                      </li>
+                      <li>
+                        <strong>System documentation</strong> is generated as it
+                        is being built
+                      </li>
+                      <li>
+                        Designers, testers, and developers work closely together
+                      </li>
+                      <li>
+                        A team has a
+                        <strong>customer representative</strong> (also known as
+                        &ldquo;product owner&rdquo;) for ensuring the system is
+                        in accordance with client needs and updating the client
+                        on progress
+                      </li>
+                      <li>
+                        Several iterations are required before system is ready
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Iterative</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Constantly focuses on
+                        <strong>planned re-working</strong> parts of system to
+                        improve them
+                      </li>
+                      <li>
+                        Develop a feature and ask for client feedback
+                        &RightArrow; <strong>re-work</strong> feature
+                      </li>
+                      <li>
+                        <em>[Compared to Agile]</em> longer framework and
+                        process, due to constant changes being made
+                      </li>
+                      <li>
+                        <em>[Compared to Agile]</em> less user involvement (no
+                        client representative in team) during development
+                      </li>
+                      <li>
+                        Each iteration provides a
+                        <strong>working model</strong> of the system, however
+                        the system may not be complete
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Incremental</strong></td>
+                  <td>
+                    <ul>
+                      <li>Developing the system in multiple stages</li>
+                      <li>
+                        After each stage, a <strong>working model</strong> of
+                        the system is provided for client to test
+                      </li>
+                      <li>
+                        Shows the system <strong>functionality</strong> to
+                        client
+                      </li>
+                      <li>Client can request changes</li>
+                      <li>
+                        <strong>High-priority features</strong> can be developed
+                        for client first
+                      </li>
+                      <li>
+                        Stages of system development run
+                        <strong>parallel</strong> to each other
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Rapid Application Development (RAD)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Developing systems in a short period of time using
+                        <strong>prototyping</strong>
+                      </li>
+                      <li>
+                        Focuses on development; less time spent on design &amp;
+                        planning of system
+                      </li>
+                      <li>Works with client closely to implement changes</li>
+                      <li>Has strict deadlines</li>
+                      <li>
+                        <strong>Reuses existing system components</strong>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Waterfall Method</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        <strong>A sequential method:</strong> the project is
+                        divided into stages; each stage must be completed before
+                        moving to the next stage
+                      </li>
+                      <li>
+                        Relies on having the system requirements well defined
+                      </li>
+                      <li>
+                        Previously completed stages can be changed due to user
+                        feedback
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Software Development Diagrams &amp; Waterfall Stages</h3>
+
+          <h4>Iterative Method</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Starts from initial requirements and basic prototype</td>
+              </tr>
+              <tr>
+                <td>
+                  Client reviews and evaluates each version to provide feedback
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Cycle of design &amp; prototype improvement repeats until
+                  client is satisfied
+                </td>
+              </tr>
+            </table>
+          </div>
+          <div class="picture-container three-quarter">
+            <img
+              src="Imgs/Chp_16/Iterative method Software Dev.png"
+              alt="Iterative method of software development diagram"
+            />
+          </div>
+
+          <h4>Incremental Method</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Requirements are split into separate builds</td>
+              </tr>
+              <tr>
+                <td>
+                  Each build goes through design &amp; development, testing, and
+                  implementation
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Builds progress in parallel to deliver working parts early
+                </td>
+              </tr>
+            </table>
+          </div>
+          <div class="picture-container three-quarter">
+            <img
+              src="Imgs/Chp_16/incremental method of software dev.png"
+              alt="Incremental method of software development diagram"
+            />
+          </div>
+
+          <h4>Waterfall Method</h4>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  Each stage finishes before the next stage begins (cascading
+                  flow)
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Well suited when requirements are clear and fixed upfront
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Earlier stages can still be revisited when feedback requires
+                  changes
+                </td>
+              </tr>
+            </table>
+          </div>
+          <div class="picture-container three-quarter">
+            <img
+              src="Imgs/Chp_16/waterfall method.png"
+              alt="Waterfall method of software development diagram"
+            />
+          </div>
+
+          <div class="process-steps">
+            <h3>Stages of Waterfall</h3>
+            <ol>
+              <li class="process-step">
+                <span class="process-step-num">1</span>
+                <strong class="process-step-title">Requirement</strong>
+                <ul>
+                  <li>
+                    Defining the user needs and purpose of the system; gathers
+                    user data
+                  </li>
+                </ul>
+              </li>
+              <li class="process-step">
+                <span class="process-step-num">2</span>
+                <strong class="process-step-title">Design</strong>
+                <ul>
+                  <li>The system's user interface and structure</li>
+                </ul>
+              </li>
+              <li class="process-step">
+                <span class="process-step-num">3</span>
+                <strong class="process-step-title">Implementation</strong>
+                <ul>
+                  <li>Developing parts of the system</li>
+                </ul>
+              </li>
+              <li class="process-step">
+                <span class="process-step-num">4</span>
+                <strong class="process-step-title">Verification</strong>
+                <ul>
+                  <li>
+                    Ensuring each feature meets user needs before moving ahead
+                  </li>
+                </ul>
+              </li>
+              <li class="process-step">
+                <span class="process-step-num">5</span>
+                <strong class="process-step-title">Maintenance</strong>
+                <ul>
+                  <li>
+                    Keeping the system running smoothly, fixing errors that show
+                    up, and updating the system
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <h3>Advantages and Disadvantages of Software Development Methods</h3>
+          <div class="standard-table multiple_pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Method</th>
+                  <th class="col-2">Advantages</th>
+                  <th class="col-3">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Agile</strong></td>
+                  <td class="col-2">
+                    &check; Modifications during the development process can be
+                    easily accommodated.<br /><br />
+                    &check; Working closely with users ensures the system meets
+                    their needs.
+                  </td>
+                  <td class="col-3">
+                    &cross; Significant user involvement can lead to many
+                    requirement changes, slowing down the project.<br /><br />
+                    &cross; Can be challenging to predict project timescales.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Iterative</strong></td>
+                  <td class="col-2">
+                    &check; Enables regular feedback, with changes included in
+                    each iteration.<br /><br />
+                    &check; Software quality improves during each iteration.
+                  </td>
+                  <td class="col-3">
+                    &cross; Multiple iterations can be challenging to manage and
+                    may take an extended period of time.<br /><br />
+                    &cross; Significant requirement changes can be difficult to
+                    implement once an iteration is completed.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Incremental</strong></td>
+                  <td class="col-2">
+                    &check; Users can benefit from the system before it is fully
+                    implemented.<br /><br />
+                    &check; High-priority features can be examined first so they
+                    are available as soon as possible.
+                  </td>
+                  <td class="col-3">
+                    &cross; Requires thorough planning to manage the order in
+                    which features are implemented.<br /><br />
+                    &cross; Each increment must be developed so it integrates
+                    with parts produced later.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Rapid application development (RAD)</strong>
+                  </td>
+                  <td class="col-2">
+                    &check; Focus on prototyping leads to rapid software
+                    delivery.<br /><br />
+                    &check; Close collaboration with the user ensures the system
+                    meets their needs.
+                  </td>
+                  <td class="col-3">
+                    &cross; Requirements must be carefully examined to ensure
+                    they can be successfully implemented.<br /><br />
+                    &cross; Limited documentation is produced, making
+                    maintenance challenging.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Waterfall</strong></td>
+                  <td class="col-2">
+                    &check; Structure is clearly defined, including the process
+                    to complete at each stage.<br /><br />
+                    &check; Development is more easily planned through
+                    identifying suitable timescales.
+                  </td>
+                  <td class="col-3">
+                    &cross; Difficult to include changes to the project once a
+                    stage is completed.<br /><br />
+                    &cross; User involvement is limited, so user feedback may
+                    not be implemented.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prototyping -->
+      <section class="content" id="prototyping">
+        <div class="content-header">
+          <h2>Prototyping</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Prototype</strong>
+            <div class="definition-text">
+              <p>
+                Early version of the software with limited functionality to
+                demonstrate how it looks and works.
+              </p>
+            </div>
+          </div>
+
+          <h3>Purpose of Prototyping</h3>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>
+                  Provides the client <strong>a feel</strong> of the
+                  application's functionality
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Client can compare prototype against
+                  <strong>requirements specification</strong> of system
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Types of Prototyping</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Prototype Type</th>
+                  <th class="col-2">Description &amp; Uses</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>Evolutionary Prototyping</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        A prototype is created which shows the core
+                        functionality and design of system
+                      </li>
+                      <li>
+                        The prototype is presented to client, who provides
+                        feedback
+                      </li>
+                      <li>Prototype is refined and presented again</li>
+                      <li>
+                        The cycle of <strong>iterations</strong> continues until
+                        all queries are clarified
+                      </li>
+                      <li>The initial prototype becomes the final product</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Incremental Prototyping</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Creates separate prototypes for multiple parts or
+                        features of the system
+                      </li>
+                      <li>
+                        Each prototype is for a different feature and runs its
+                        own cycle of feedback and implementation
+                      </li>
+                      <li>Each prototype is <strong>iterated</strong> over</li>
+                      <li>
+                        The final changes from these individual prototypes are
+                        combined to create the product
+                      </li>
+                      <li>
+                        Each prototype is functional and can be used by the
+                        client until the next one is ready
+                      </li>
+                      <li>
+                        Only requirements that are well understood are developed
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Throwaway Prototyping</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        This is discarded once the final system has been
+                        developed
+                      </li>
+                      <li>Only for reference for the client</li>
+                      <li>
+                        <strong
+                          >Never becomes part of the completed system</strong
+                        >
+                      </li>
+                      <li>
+                        Mainly for:
+                        <ul>
+                          <li>
+                            Exploring new ideas or variations of the system
+                          </li>
+                          <li>Testing and trying out functionalities</li>
+                          <li><strong>Simulate</strong> processes</li>
+                        </ul>
+                      </li>
+                      <li>
+                        The system can be fine-tuned in a
+                        <strong>cost-effective</strong> way
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Rapid Prototyping</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Prototype to immediately build features or system
+                        functionality with the sole purpose of gathering user
+                        feedback
+                      </li>
+                      <li>Prototypes can be included in the final system</li>
+                      <li>
+                        Used to understand system requirements, for example if
+                        users' needs are vague
+                      </li>
+                      <li>
+                        Find design flaws in system; can be fixed easily in a
+                        prototype (compared to actual system)
+                      </li>
+                      <li>Testing new user interfaces</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Advantages and Disadvantages of Each Type of Prototyping</h3>
+          <div class="standard-table multiple_pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Type of Prototyping</th>
+                  <th class="col-2">Advantages</th>
+                  <th class="col-3">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Evolutionary</strong></td>
+                  <td class="col-2">
+                    &check; Allows for the system to be refined over time.<br /><br />
+                    &check; Users are closely involved.
+                  </td>
+                  <td class="col-3">
+                    &cross; User involvement can lead to additional requirements
+                    being specified.<br /><br />
+                    &cross; Frequent changes to the prototype need to be
+                    carefully managed.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Incremental</strong></td>
+                  <td class="col-2">
+                    &check; Functioning parts of the system are available from
+                    an early stage of development.<br /><br />
+                    &check; Changes can be made based on user feedback.
+                  </td>
+                  <td class="col-3">
+                    &cross; Careful planning is needed to ensure prototypes can
+                    integrate with the whole system.<br /><br />
+                    &cross; Key features for each increment need to be
+                    identified.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Throwaway</strong></td>
+                  <td class="col-2">
+                    &check; Ideas can be quickly explored and discussed.<br /><br />
+                    &check; User requirements can be clearly determined.
+                  </td>
+                  <td class="col-3">
+                    &cross; Prototypes cannot be used within the new system.<br /><br />
+                    &cross; Effort may be wasted if the ideas in a prototype are
+                    not incorporated into the system.
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Rapid</strong></td>
+                  <td class="col-2">
+                    &check; Feedback can be gained quickly from the user.<br /><br />
+                    &check; Prototypes form part of the new system.
+                  </td>
+                  <td class="col-3">
+                    &cross; Prototypes may have limited functionality due to the
+                    rapid speed of development.<br /><br />
+                    &cross; Can be challenging to integrate prototypes into the
+                    system.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>
