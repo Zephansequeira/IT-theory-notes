@@ -285,7 +285,7 @@ header .logo {
 nav {
   display: grid;
   grid-template-columns: max-content 1fr;
-  gap: clamp(2rem, 8vw, 14rem);
+
   align-items: center;
 }
 
@@ -354,11 +354,10 @@ nav {
 /* Navigation links */
 .main-nav {
   display: flex;
-  gap: 2rem;
-
   list-style: none;
   align-items: center;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .main-nav li {

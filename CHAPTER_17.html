@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 17</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_17.html" class="nav-link active-link"
+                  >Chapter 17</a
+                >
+                <div class="p-c--content">
+                  <a href="#data-transformation">Data Transformation</a><br />
+                  <a href="#pivot-tables">Pivot Tables</a><br />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Chapter Header -->
+      <section class="content chapter-header" id="top">
+        <h1>CHAPTER 17: Data Analysis and Visualisation</h1>
+      </section>
+
+      <!-- Data Transformation -->
+      <section class="content" id="data-transformation">
+        <div class="content-header">
+          <h2>Data Transformation</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Data Transformation</strong>
+            <div class="definition-text">
+              <p>Changing data from one format or structure to another.</p>
+            </div>
+          </div>
+
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Original data may not be in the format required</td>
+              </tr>
+              <tr>
+                <td>Carried out by specialized software</td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Types of Data Transformation</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Transformation Type</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>Constructive Transformation</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Copies and replicates data; <strong>adds</strong> fields
+                      </li>
+                      <li>
+                        Combines existing data with other data from several
+                        databases
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Destructive Transformation</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li><strong>Deletion</strong> of fields and records</li>
+                      <li>Simplifying data</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Aesthetic</strong></td>
+                  <td>
+                    <ul>
+                      <li>Transformed to a <strong>standard form</strong></li>
+                      <li>
+                        Can be used across software (e.g., Date in
+                        <em>YYYY/MM/DD</em>)
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Normalization</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Using data in <strong>relational databases</strong>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Cleaning Data</h3>
+          <div class="definition-box">
+            <strong>Cleaning Data</strong>
+            <div class="definition-text">
+              <p>
+                Process of removing unwanted, incomplete data and data that has
+                errors from a <strong>data set</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Reduces chances of system crashing due to faulty data</td>
+                  <td>Requires specialist software</td>
+                </tr>
+                <tr>
+                  <td>More accurate calculations; fewer inaccuracies</td>
+                  <td>High cost: skilled labour required</td>
+                </tr>
+                <tr>
+                  <td>High-quality data produced</td>
+                  <td>Uses large amounts of computing resources</td>
+                </tr>
+                <tr>
+                  <td class="blank-row"></td>
+                  <td>Time-consuming to carry out</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Data Integration</h3>
+          <div class="definition-box">
+            <strong>Data Integration</strong>
+            <div class="definition-text">
+              <p>Combines data from different sources.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pivot Tables -->
+      <section class="content" id="pivot-tables">
+        <div class="content-header">
+          <h2>Pivot Tables</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Pivot Tables</strong>
+            <div class="definition-text">
+              <p>
+                Summarises large amounts of data; can find patterns and trends
+                and link to external data sources.
+              </p>
+            </div>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <h3>Overview</h3>
+              <table>
+                <tr>
+                  <td>
+                    Data to be used needs to be cleaned beforehand and formatted
+                  </td>
+                </tr>
+                <tr>
+                  <td>No blank columns</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>Pivot charts</strong> are used to display data from
+                    pivot tables
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="simple-table">
+              <h3>Data Structure for Pivot Tables</h3>
+              <table>
+                <tr>
+                  <td>
+                    Tabular or a flat-file structure (data arranged in rows and
+                    columns with headings)
+                  </td>
+                </tr>
+                <tr>
+                  <td>Categorized fields</td>
+                </tr>
+                <tr>
+                  <td>Consistent data (no blank spaces)</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <h3>Dashboards</h3>
+          <div class="definition-box">
+            <strong>Dashboards</strong>
+            <div class="definition-text">
+              <p>
+                Allow the user to view many data visualisations on a single
+                page.
+              </p>
+            </div>
+          </div>
+
+          <div class="simple-table">
+            <h3>Include</h3>
+            <table>
+              <tr>
+                <td>Shapes &amp; Graphics</td>
+              </tr>
+              <tr>
+                <td>Pivot Tables, Charts</td>
+              </tr>
+              <tr>
+                <td>Tables</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>
