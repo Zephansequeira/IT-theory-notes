@@ -1,52 +1,497 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IT Theory Notes</title>
+    <title>IT Theory Notes — Dashboard</title>
     <link rel="stylesheet" href="css/main.css" />
     <link rel="stylesheet" href="css/queries.css" />
-    <link rel="icon" href="assets/logo.png" type="image/png" />
-
-    <!-- Google Font (optional but makes it cleaner) -->
+    <link rel="icon" href="Imgs/icons/logo.png" type="image/png" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script defer src="javascript/search-index.js"></script>
+    <script defer src="javascript/home.js"></script>
   </head>
   <body class="index">
-    <!-- Header -->
-    <header class="header">
-      <div class="logo-container">
-        <img src="Imgs/icons/logo.png" alt="IT Logo" class="logo" />
-        <h1 class="site-title">IT Theory Notes</h1>
+    <!-- Minimal Header: Logo, Title, Dashboard -->
+    <header class="home-header">
+      <div class="home-header-inner">
+        <a href="index.html" class="home-brand">
+          <img src="Imgs/icons/logo.png" alt="IT Theory Notes logo" class="home-logo" />
+          <span class="home-site-title">IT Theory Notes</span>
+        </a>
+        <a href="index.html" class="home-dashboard-link">Dashboard</a>
       </div>
     </header>
 
-    <!-- Tagline -->
-    <section class="tagline">
-      <p>Hand-crafted Notes at your fingertips</p>
-      <div class="underline"></div>
-    </section>
+    <main class="home-main">
+      <!-- Intro + Search & Category Toolbar -->
+      <section class="home-toolbar" aria-label="Search and filter chapters">
+        <div class="home-intro">
+          <h1>Cambridge 9626 IT Theory Notes</h1>
+          <p>Hand-crafted notes structured for quick revision — browse by unit or search any topic or phrase.</p>
+        </div>
 
-    <!-- Chapter Grid -->
-    <main class="chapter-grid">
-      <a href="CHAPTER_1.html" class="chapter-card">Chapter 1</a>
-      <a href="CHAPTER_2.html" class="chapter-card">Chapter 2</a>
-      <a href="CHAPTER_3.html" class="chapter-card">Chapter 3</a>
-      <a href="CHAPTER_5.html" class="chapter-card">Chapter 5</a>
-      <a href="CHAPTER_6.html" class="chapter-card">Chapter 6</a>
-      <a href="CHAPTER_7.html" class="chapter-card">Chapter 7</a>
-      <a href="CHAPTER_9.html" class="chapter-card">Chapter 9</a>
-      <a href="CHAPTER_12.html" class="chapter-card">Chapter 12</a>
-      <a href="CHAPTER_13.html" class="chapter-card">Chapter 13</a>
-      <a href="CHAPTER_16.html" class="chapter-card">Chapter 16</a>
-      <a href="CHAPTER_17.html" class="chapter-card">Chapter 17</a>
+        <div class="home-search-wrap">
+          <div class="home-search-box">
+            <svg
+              class="home-search-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="home-search-input"
+              class="home-search-input"
+              placeholder="Search chapters, topics, or any note… (Press / to focus, Esc to clear)"
+              autocomplete="off"
+              aria-label="Search chapters, topics, or notes"
+              aria-controls="home-search-results"
+              aria-expanded="false"
+            />
+            <button
+              type="button"
+              id="home-search-clear"
+              class="home-search-clear"
+              aria-label="Clear search"
+              hidden
+            >
+              &times;
+            </button>
+            <span class="home-search-kbd" id="home-search-kbd" aria-hidden="true">
+              <kbd>/</kbd>
+            </span>
+          </div>
+
+          <p class="home-search-hint">
+            Full-text search across all 12 chapters &amp; 66 sections &middot;
+            <kbd>/</kbd> to focus &middot; <kbd>Esc</kbd> to clear
+          </p>
+
+          <div
+            id="home-search-results"
+            class="home-search-results"
+            role="listbox"
+            aria-label="Search results"
+            hidden
+          ></div>
+        </div>
+
+        <div class="unit-filters" role="group" aria-label="Filter by category">
+          <button type="button" class="unit-pill active" data-filter="all">
+            All <span class="pill-count">12</span>
+          </button>
+          <button type="button" class="unit-pill" data-filter="AS">
+            AS <span class="pill-count">7</span>
+          </button>
+          <button type="button" class="unit-pill" data-filter="A2 Theory">
+            A2 Theory <span class="pill-count">3</span>
+          </button>
+          <button type="button" class="unit-pill" data-filter="A2 Prac">
+            A2 Prac <span class="pill-count">2</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Empty State -->
+      <div id="home-empty-state" class="home-empty-state" hidden>
+        <p id="home-empty-message">No chapters or notes match your search.</p>
+        <button type="button" id="home-empty-reset" class="home-reset-btn">
+          Clear search
+        </button>
+      </div>
+
+      <!-- Category: AS (Chapters 1–9) -->
+      <section class="unit-section" data-unit="AS" id="unit-as">
+        <div class="unit-heading-row">
+          <h2 class="unit-heading">AS</h2>
+          <span class="unit-range">Chapters 1–9</span>
+          <span class="unit-count">7 Chapters</span>
+          <div class="unit-divider"></div>
+        </div>
+
+        <div class="hub-grid">
+          <article class="hub-card" data-chapter="1" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 1</span>
+            </div>
+            <a href="CHAPTER_1.html" class="hub-title">
+              Data Processing &amp; Information
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_1.html#data-and-information">
+                  <span>Data &amp; Information</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_1.html#encryption">
+                  <span>Encryption</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_1.html#data-processing">
+                  <span>Data Processing</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="2" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 2</span>
+            </div>
+            <a href="CHAPTER_2.html" class="hub-title">
+              Hardware &amp; Software
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_2.html#mainframe-supercomputers">
+                  <span>Mainframe &amp; Supercomputers</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_2.html#system-software">
+                  <span>System Software</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_2.html#user-interfaces">
+                  <span>User Interfaces</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="3" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 3</span>
+            </div>
+            <a href="CHAPTER_3.html" class="hub-title">
+              Monitoring &amp; Control
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_3.html#sensors">
+                  <span>Sensors</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_3.html#actuators">
+                  <span>Actuators</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_3.html#control-systems">
+                  <span>Control Systems</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="5" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 5</span>
+            </div>
+            <a href="CHAPTER_5.html" class="hub-title">eSecurity</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_5.html#personal-data">
+                  <span>Personal Data</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_5.html#malware">
+                  <span>Malware</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="6" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 6</span>
+            </div>
+            <a href="CHAPTER_6.html" class="hub-title">The Digital Divide</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_6.html#types">
+                  <span>Types of Digital Divide</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_6.html#causes">
+                  <span>Causes of the Digital Divide</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_6.html#impacts&solutions">
+                  <span>Impacts &amp; Solutions</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="7" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 7</span>
+            </div>
+            <a href="CHAPTER_7.html" class="hub-title">Expert Systems</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_7.html#components-of-expert-system">
+                  <span>Components of an Expert System</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_7.html#backward-forward-chaining">
+                  <span>Forward &amp; Backward Chaining</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_7.html#ai-social-media">
+                  <span>AI in Social Media</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="9" data-category="AS">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 9</span>
+            </div>
+            <a href="CHAPTER_9.html" class="hub-title">
+              Models, Simulations &amp; What-if Analysis
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_9.html#what-if-goal-seek">
+                  <span>What-if Analysis &amp; Goal Seek</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_9.html#applications-of-models">
+                  <span>Applications of Computer Models</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_9.html#simulation-advantages-disadvantages">
+                  <span>Simulations Pros &amp; Cons</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category: A2 Theory (Chapters 10–16) -->
+      <section class="unit-section" data-unit="A2 Theory" id="unit-a2-theory">
+        <div class="unit-heading-row">
+          <h2 class="unit-heading">A2 Theory</h2>
+          <span class="unit-range">Chapters 10–16</span>
+          <span class="unit-count">3 Chapters</span>
+          <div class="unit-divider"></div>
+        </div>
+
+        <div class="hub-grid">
+          <article class="hub-card" data-chapter="12" data-category="A2 Theory">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 12</span>
+            </div>
+            <a href="CHAPTER_12.html" class="hub-title">IT in Society</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_12.html#digital-currency">
+                  <span>12.1 Digital Currency</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_12.html#data-mining">
+                  <span>12.2 Data Mining</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_12.html#social-networking">
+                  <span>12.3 Social-Networking Platforms</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="13" data-category="A2 Theory">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 13</span>
+            </div>
+            <a href="CHAPTER_13.html" class="hub-title">
+              New &amp; Emerging Technology
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_13.html#ai">
+                  <span>Artificial Intelligence (AI)</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_13.html#virtual-reality">
+                  <span>Virtual &amp; Augmented Reality</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_13.html#robotics">
+                  <span>Robotics &amp; Automation</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card" data-chapter="16" data-category="A2 Theory">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 16</span>
+            </div>
+            <a href="CHAPTER_16.html" class="hub-title">System Life Cycle</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_16.html#stage-1-analysis">
+                  <span>Stage 1: Analysis</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_16.html#stage-3-development-testing">
+                  <span>Development &amp; Testing</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_16.html#prototyping">
+                  <span>Prototyping</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category: A2 Prac (Chapters 17–20) -->
+      <section class="unit-section" data-unit="A2 Prac" id="unit-a2-prac">
+        <div class="unit-heading-row">
+          <h2 class="unit-heading">A2 Prac</h2>
+          <span class="unit-range">Chapters 17–20</span>
+          <span class="unit-count">2 Ready &middot; 2 Upcoming</span>
+          <div class="unit-divider"></div>
+        </div>
+
+        <div class="hub-grid">
+          <article class="hub-card" data-chapter="17" data-category="A2 Prac">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 17</span>
+            </div>
+            <a href="CHAPTER_17.html" class="hub-title">
+              Data Analysis and Visualisation
+            </a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_17.html#data-transformation">
+                  <span>Data Transformation &amp; Cleaning</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_17.html#pivot-tables">
+                  <span>Pivot Tables &amp; Dashboards</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card hub-card-upcoming" data-placeholder="true" data-category="A2 Prac" aria-disabled="true">
+            <div class="hub-card-head">
+              <span class="hub-badge hub-badge-muted">Chapter 18</span>
+              <span class="hub-status-pill">Coming soon</span>
+            </div>
+            <p class="hub-title hub-title-muted">Notes coming soon</p>
+            <p class="hub-upcoming-note">This chapter will be added in a future update.</p>
+          </article>
+
+          <article class="hub-card" data-chapter="19" data-category="A2 Prac">
+            <div class="hub-card-head">
+              <span class="hub-badge">Chapter 19</span>
+            </div>
+            <a href="CHAPTER_19.html" class="hub-title">Graphics Creation</a>
+            <ul class="hub-subtopics">
+              <li>
+                <a href="CHAPTER_19.html#bitmap-vector-graphics">
+                  <span>Bitmap &amp; Vector Graphics</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_19.html#image-file-formats">
+                  <span>Image File Formats</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+              <li>
+                <a href="CHAPTER_19.html#nodes">
+                  <span>Nodes &amp; Paths</span>
+                  <span class="hub-chevron" aria-hidden="true">&rsaquo;</span>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="hub-card hub-card-upcoming" data-placeholder="true" data-category="A2 Prac" aria-disabled="true">
+            <div class="hub-card-head">
+              <span class="hub-badge hub-badge-muted">Chapter 20</span>
+              <span class="hub-status-pill">Coming soon</span>
+            </div>
+            <p class="hub-title hub-title-muted">Notes coming soon</p>
+            <p class="hub-upcoming-note">This chapter will be added in a future update.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <p>© 2025 IT Theory Notes</p>
+    <footer class="home-footer">
+      <p>&copy; 2025 IT Theory Notes</p>
     </footer>
   </body>
 </html>

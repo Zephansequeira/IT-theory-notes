@@ -255,6 +255,75 @@
   .definition-box-special {
     padding: 3rem;
   }
+
+  /* Index Study Hub (mobile) */
+  body.index {
+    padding-top: 0;
+  }
+
+  .index .home-header-inner {
+    padding: 1rem 1.4rem;
+    gap: 1rem;
+  }
+
+  .index .home-logo {
+    width: 3.4rem;
+    height: 3.4rem;
+  }
+
+  .index .home-site-title {
+    font-size: clamp(1.6rem, 4.4vw, 2rem);
+  }
+
+  .index .home-dashboard-link {
+    font-size: 1.3rem;
+    padding: 0.65rem 1.4rem;
+  }
+
+  .index .home-main {
+    padding: 2.4rem 1.4rem 4rem;
+  }
+
+  .index .home-intro h1 {
+    font-size: 2.4rem;
+  }
+
+  .index .home-intro p {
+    font-size: 1.45rem;
+    line-height: 2.2rem;
+  }
+
+  .index .home-search-input {
+    font-size: 1.4rem;
+  }
+
+  .index .home-search-input::placeholder {
+    font-size: 1.3rem;
+  }
+
+  .index .home-search-kbd {
+    display: none;
+  }
+
+  .index .unit-heading-row {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .index .unit-divider {
+    display: none;
+  }
+
+  .index .hub-grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 960px) and (min-width: 601px) {
+  .index .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* Mobile overflow / right‑white-space fixes for ~450×821 devices */

@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+    <script defer src="javascript/index.js"></script>
+    <title>IT Theory Notes - Chapter 19</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="nav-link-wrap">
+          <div class="navigation nav-left">
+            <img src="Imgs/icons/logo.png" class="logo" alt="Logo" />
+            <h1>IT Theory Notes</h1>
+          </div>
+        </a>
+        <div class="navigation">
+          <ul class="main-nav">
+            <li>
+              <div class="p-c--box">
+                <a href="CHAPTER_19.html" class="nav-link active-link"
+                  >Chapter 19</a
+                >
+                <div class="p-c--content">
+                  <a href="#bitmap-vector-graphics"
+                    >Bitmap &amp; Vector Graphics</a
+                  ><br />
+                  <a href="#image-file-formats">Image File Formats</a><br />
+                  <a href="#compression-and-drawing-tools"
+                    >Compression &amp; Drawing Tools</a
+                  ><br />
+                  <a href="#nodes">Nodes</a><br />
+                  <a href="#bitmap-to-vector"
+                    >Bitmap Images &amp; Removal Tools</a
+                  ><br />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Chapter Header -->
+      <section class="content chapter-header" id="top">
+        <h1>CHAPTER 19: Graphics Creation</h1>
+      </section>
+
+      <!-- Bitmap & Vector Graphics -->
+      <section class="content" id="bitmap-vector-graphics">
+        <div class="content-header">
+          <h2>Bitmap &amp; Vector Graphics</h2>
+        </div>
+        <div class="content-box">
+          <h3>Bitmap Graphics</h3>
+          <div class="definition-box">
+            <strong>Resolution</strong>
+            <div class="definition-text">
+              <p>
+                How detailed an image is, determined by the number of pixels it
+                consists of and the amount of data held by each pixel.
+              </p>
+            </div>
+          </div>
+
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Images are made up of <strong>pixels</strong></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Pixels</strong> are stored by computers as arrays
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Pixels hold data about image colour and brightness
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Increasing Resolution of Image:</strong><br />
+                  1. More pixels in image<br />
+                  2. More data stored per pixel
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Bitmap images can be <strong>compressed</strong> to reduce
+                  size
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Vector Graphics</h3>
+          <div class="simple-table">
+            <table>
+              <tr>
+                <td>Digital images built from geometric shapes</td>
+              </tr>
+              <tr>
+                <td>Used for CAD, 3D animations, and illustration</td>
+              </tr>
+              <tr>
+                <td>
+                  Can be <strong>scaled</strong> without losing data and image
+                  quality
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <h3>Layers</h3>
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Individual sheets that hold elements</td>
+                </tr>
+                <tr>
+                  <td>Are <strong>transparent</strong></td>
+                </tr>
+                <tr>
+                  <td>Can be <strong>stacked</strong> on top of each other</td>
+                </tr>
+                <tr>
+                  <td>
+                    Individual layers can be changed without affecting others
+                  </td>
+                </tr>
+                <tr>
+                  <td>Layers can be grouped together or merged</td>
+                </tr>
+                <tr>
+                  <td>Layers can be locked &RightArrow; prevent any edits</td>
+                </tr>
+                <tr>
+                  <td>Layers can be hidden &RightArrow; contents not seen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Transforming Tools</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Tool</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Scale</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Change the <strong>viewed size</strong> of the image
+                      </li>
+                      <li>Does not change pixels of image</li>
+                      <li>Can result in loss of quality (data)</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Resize</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Changes image's <strong>actual size</strong> by changing
+                        the number of pixels
+                      </li>
+                      <li>Affects quality if pixels are lost</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Shear and Skew</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Shifts points of shape from a fixed anchor point
+                      </li>
+                      <li>Can be rotated horizontally or vertically</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Reflect</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        A <strong>mirror image</strong> is produced of the
+                        original
+                      </li>
+                      <li>Rotate 180&deg;, horizontally or vertically</li>
+                      <li>All other properties remain the same</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Rotate</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Rotate the image in a circular motion around a fixed
+                        point
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Grouping or Merging Tools</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Tool</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Group / Ungroup</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Several layers or components are grouped together
+                        &RightArrow; can be moved and edited all together
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Combine / Join</strong></td>
+                  <td>
+                    <ul>
+                      <li>Multiple separate elements form 1 element</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Add / Subtract</strong></td>
+                  <td>
+                    <ul>
+                      <li>2 or more shapes being combined together</li>
+                      <li>Parts of shapes being removed</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Intersect</strong></td>
+                  <td>
+                    <ul>
+                      <li>When parts of 2 shapes overlap with each other</li>
+                      <li>Only the overlapped parts are seen</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Layout Tools</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Tool</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Rulers</strong></td>
+                  <td>
+                    <ul>
+                      <li>Are on the left and top of the image</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Grids</strong></td>
+                  <td>
+                    <ul>
+                      <li>Overlay of squares on the image</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Guidelines</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Lines placed on image using rulers for easier placement
+                        of images / shapes
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Snapping</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Easier and less time-consuming placement of elements
+                      </li>
+                      <li>Neater appearance</li>
+                      <li>Elements snap to the nearest grid point</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Image File Formats -->
+      <section class="content" id="image-file-formats">
+        <div class="content-header">
+          <h2>Image File Formats</h2>
+        </div>
+        <div class="content-box">
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">File Format</th>
+                  <th class="col-2">Characteristics &amp; Uses</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1">
+                    <strong>Scalable Vector Graphics (SVG)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Uses an XML-based markup that is stored as text and can
+                        be edited
+                      </li>
+                      <li>
+                        <strong>Advantages:</strong>
+                        <ul>
+                          <li>
+                            Does not lose quality when scaled or zoomed in
+                            &RightArrow; <strong>Lossless scaling</strong>
+                          </li>
+                          <li>Used for webpages &RightArrow; faster rendering</li>
+                          <li>CSS can be used to change image properties</li>
+                          <li>Open to all users and operating systems</li>
+                        </ul>
+                      </li>
+                      <li>
+                        <strong>Disadvantages:</strong>
+                        <ul>
+                          <li>Does not support compression</li>
+                          <li>
+                            Less suitable for photography and complex colours
+                          </li>
+                          <li>Slower rendering for heavy images</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Windows Bitmap (BMP)</strong></td>
+                  <td>
+                    <ul>
+                      <li><strong>Lossless</strong></li>
+                      <li>
+                        Pixel colour values stored in a grid of rows and columns
+                      </li>
+                      <li>Faster decoding</li>
+                      <li>Not useful for web and apps</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Joint Photographic Experts Group (JPEG)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Files can be compressed heavily</li>
+                      <li>
+                        <strong>Lossy compression</strong> &RightArrow; loss of
+                        data
+                      </li>
+                      <li>Widely supported by browsers and software</li>
+                      <li>Smaller file size; easy to transfer</li>
+                      <li>Does not support <strong>transparency</strong></li>
+                      <li>Shorter download times</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Portable Network Graphics (PNG)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        <strong>Lossless compression</strong>; preserves image
+                        quality
+                      </li>
+                      <li>More colour-depth and image quality</li>
+                      <li>Larger file size; can have longer download times</li>
+                      <li>Supports <strong>transparency</strong></li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Graphics Interchange Format (GIF)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Graphics displayed on the internet</li>
+                      <li>Supports 256 colours (fewer colours)</li>
+                      <li>Can store basic animations</li>
+                      <li>
+                        <strong>Lossless compression</strong>; faster to
+                        transfer
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Portable Document Format (PDF)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Documents are independent of hardware and software; can
+                        be opened in browser
+                      </li>
+                      <li>Runs across all operating systems</li>
+                      <li>Holds text, images, visuals, and links</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compression & Drawing Tools -->
+      <section class="content" id="compression-and-drawing-tools">
+        <div class="content-header">
+          <h2>Compression &amp; Vector Drawing Tools</h2>
+        </div>
+        <div class="content-box">
+          <h3>Lossy and Lossless Compression</h3>
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Lossless Compression</th>
+                  <th class="col-2">Lossy Compression</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>All image data retained</td>
+                  <td>Permanent loss of data; cannot be retrieved</td>
+                </tr>
+                <tr>
+                  <td>Coding for redundant or repeating data</td>
+                  <td>Uses human perception</td>
+                </tr>
+                <tr>
+                  <td>Usually PNG, GIF</td>
+                  <td>Usually JPEG</td>
+                </tr>
+                <tr>
+                  <td>Used for images with repetitive data</td>
+                  <td>Used for complex images</td>
+                </tr>
+                <tr>
+                  <td>No visual impact</td>
+                  <td>Visual impact seen</td>
+                </tr>
+                <tr>
+                  <td>No impact on <strong>resolution</strong></td>
+                  <td>Loss in <strong>resolution</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Vector Drawing Tools</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Tool / Element</th>
+                  <th class="col-2">Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Lines</strong></td>
+                  <td>
+                    <ul>
+                      <li><strong>Open path:</strong> 2 ends</li>
+                      <li>
+                        <strong>Compound path:</strong> made of 2 or more paths
+                        combined
+                      </li>
+                      <li>
+                        <strong>Closed path:</strong> has no ends (e.g., circle)
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1">
+                    <strong>Freehand Drawing (Pen Tool)</strong>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>
+                        Select a point and drag cursor across; a path is drawn
+                        by automatically placing <strong>nodes</strong>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>B&eacute;zier Curves</strong></td>
+                  <td>
+                    <ul>
+                      <li>Created by placing points in a sequence</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Shape Tools</strong></td>
+                  <td>
+                    <ul>
+                      <li>Used to draw standard geometric shapes</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Straight Lines</strong></td>
+                  <td>
+                    <ul>
+                      <li>Used to draw straight line segments</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Nodes -->
+      <section class="content" id="nodes">
+        <div class="content-header">
+          <h2>Nodes</h2>
+        </div>
+        <div class="content-box">
+          <div class="definition-box">
+            <strong>Nodes</strong>
+            <div class="definition-text">
+              <p>
+                Control points that change the direction, length, and position
+                of a path.
+              </p>
+            </div>
+          </div>
+
+          <div class="standard-table comparison-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Symmetrical Nodes</th>
+                  <th class="col-2">Asymmetrical Nodes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Have handles that are always 180&deg; to each other
+                  </td>
+                  <td class="blank-row"></td>
+                </tr>
+                <tr>
+                  <td>Rotating one handle rotates the other too equally</td>
+                  <td class="blank-row"></td>
+                </tr>
+                <tr>
+                  <td>Handle lengths are the same length</td>
+                  <td>Not the same length</td>
+                </tr>
+                <tr>
+                  <td>Handles cannot be changed independently</td>
+                  <td>Can be changed independently</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="two-grid-col">
+            <div class="simple-table">
+              <h3>Cusp Nodes</h3>
+              <table>
+                <tr>
+                  <td>
+                    Handles can be rotated independently so they are not always
+                    180&deg;
+                  </td>
+                </tr>
+                <tr>
+                  <td>Make extreme, sharp changes to a curve</td>
+                </tr>
+              </table>
+            </div>
+
+            <div class="simple-table">
+              <h3>Smooth Nodes</h3>
+              <table>
+                <tr>
+                  <td>
+                    Handles that are on a straight line going into a curve
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Make gentle, smoother changes in the direction of the curve
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bitmap Images & Removal Tools -->
+      <section class="content" id="bitmap-to-vector">
+        <div class="content-header">
+          <h2>Bitmap Images &amp; Removal Tools</h2>
+        </div>
+        <div class="content-box">
+          <h3>Bitmap Images</h3>
+          <div class="definition-box">
+            <strong>Bitmap-to-Vector Conversion</strong>
+            <div class="definition-text">
+              <p>
+                Bitmap images can be converted to vector images that allow them
+                to be edited; pixels are converted to lines and shapes.
+              </p>
+            </div>
+          </div>
+
+          <h3>Converting Bitmap to Vector Images</h3>
+          <div class="standard-table pros_cons-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Advantages</th>
+                  <th class="col-2">Disadvantages</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>File sizes are smaller for storing</td>
+                  <td>
+                    Vector images do not display complex imaging as bitmaps can
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Vector images can be scaled without losing quality
+                  </td>
+                  <td>
+                    When converted to vector, images do not appear realistic
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Suitable for text-based images &RightArrow; text properties
+                    can be controlled
+                  </td>
+                  <td>Requires more computational power</td>
+                </tr>
+                <tr>
+                  <td>Suitable for sharp edges and editable images</td>
+                  <td class="blank-row"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Tools to Remove Parts of Image</h3>
+          <div class="standard-table term-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="col-1">Tool</th>
+                  <th class="col-2">How It Works</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-1"><strong>Masking Tool</strong></td>
+                  <td>
+                    <ul>
+                      <li>Changes the opacity of a layer</li>
+                      <li>Different colours can be used as the mask</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Lasso Tool</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Free selection tool used to mark out an area to edit by
+                        <strong>freehand drawing</strong>
+                      </li>
+                      <li>
+                        Pointer at start point, place multiple points, stops
+                        when pointer is back at start point
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="col-1"><strong>Magic Wand Tool</strong></td>
+                  <td>
+                    <ul>
+                      <li>
+                        Automatically highlights areas or objects with similar
+                        styling or colours
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>
