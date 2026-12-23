@@ -975,6 +975,10 @@ section[id] {
   display: none !important;
 }
 
+.auth-pending {
+  visibility: hidden;
+}
+
 /* Override global chapter header styling strictly on index */
 .index .home-header {
   position: sticky;
@@ -1034,12 +1038,95 @@ section[id] {
   border-radius: 999px;
   box-shadow: 0 3px 10px rgba(25, 118, 210, 0.22);
   white-space: nowrap;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .index .home-dashboard-link:hover {
   transform: translateY(-1px);
   box-shadow: 0 5px 14px rgba(25, 118, 210, 0.3);
+}
+
+.index .home-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.index .auth-user-pill {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #132238;
+  background: #edf4ff;
+  border: 1px solid #cfe0f7;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.index .auth-settings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.8rem;
+  height: 3.8rem;
+  border-radius: 999px;
+  color: #132238;
+  background: #edf4ff;
+  border: 1px solid #cfe0f7;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.index .auth-settings-btn svg {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.index .auth-settings-btn:hover {
+  background: #9ecfff;
+  border-color: #1976d2;
+  color: #ffffff;
+  transform: translateY(-1px) rotate(22deg);
+}
+
+.index .auth-settings-btn:focus-visible {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+.index .auth-logout-btn {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0a0f1c;
+  background: #ffffff;
+  border: 1.5px solid #0a0f1c;
+  padding: 0.72rem 1.6rem;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.index .auth-logout-btn:hover:not(:disabled) {
+  background: #0a0f1c;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.index .auth-logout-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 /* Main container */
@@ -1091,12 +1178,16 @@ section[id] {
   border-radius: 1.4rem;
   padding: 0.4rem 1.4rem 0.4rem 1.6rem;
   box-shadow: 0 6px 22px rgba(25, 118, 210, 0.08);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .index .home-search-box:focus-within {
   border-color: #1976d2;
-  box-shadow: 0 0 0 4px rgba(25, 118, 210, 0.14), 0 8px 24px rgba(25, 118, 210, 0.12);
+  box-shadow:
+    0 0 0 4px rgba(25, 118, 210, 0.14),
+    0 8px 24px rgba(25, 118, 210, 0.12);
 }
 
 .index .home-search-icon {
@@ -1142,7 +1233,9 @@ section[id] {
   align-items: center;
   justify-content: center;
   margin-left: 0.8rem;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
 }
 
 .index .home-search-clear:hover {
@@ -1423,7 +1516,10 @@ section[id] {
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .index .hub-card:hover {
@@ -1493,7 +1589,11 @@ section[id] {
   border: 1px solid #e6eef8;
   border-radius: 0.9rem;
   padding: 0.8rem 1.2rem;
-  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease,
+    transform 0.15s ease;
 }
 
 .index .hub-subtopics a span {

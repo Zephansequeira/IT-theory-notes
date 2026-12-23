@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In — IT Theory Notes</title>
+    <link rel="icon" href="Imgs/icons/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/auth.css" />
+
+    <!-- Supabase JS v2 + Project Config + Client Initializer -->
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="supabase/supabase-config.js"></script>
+    <script defer src="javascript/supabase-client.js"></script>
+    <script defer src="javascript/password-utils.js"></script>
+    <script defer src="javascript/auth.js"></script>
+  </head>
+  <body class="auth-page">
+    <main class="auth-main">
+      <section class="auth-card" aria-label="Account authentication">
+        <!-- Compact Centered Brand Top Header (Logo, Title & Subtitle) -->
+        <div class="auth-card-hero">
+          <div class="auth-hero-brand">
+            <img
+              src="Imgs/icons/logo.png"
+              alt="IT Theory Notes logo"
+              class="auth-hero-logo"
+            />
+            <span class="auth-hero-title">IT Theory Notes</span>
+          </div>
+          <p class="auth-hero-subtitle">
+            Log in to unlock structured revision notes &mdash; 9626 IT AS &amp; A levels.
+          </p>
+        </div>
+
+        <!-- Interactive Auth Forms -->
+        <div class="auth-panel">
+          <!-- Segmented Tabs (shown on Sign In & Sign Up) -->
+          <div class="auth-tabs" id="auth-tabs" role="tablist" aria-label="Authentication mode">
+            <button
+              type="button"
+              class="auth-tab active"
+              id="tab-signin"
+              role="tab"
+              aria-selected="true"
+              aria-controls="view-signin"
+              data-view="signin"
+            >
+              Log In
+            </button>
+            <button
+              type="button"
+              class="auth-tab"
+              id="tab-signup"
+              role="tab"
+              aria-selected="false"
+              aria-controls="view-signup"
+              data-view="signup"
+            >
+              Sign Up
+            </button>
+          </div>
+
+          <!-- Shared Alert Banner -->
+          <div
+            id="auth-alert"
+            class="auth-alert auth-alert-error"
+            role="alert"
+            aria-live="polite"
+            hidden
+          >
+            <svg
+              class="auth-alert-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span id="auth-alert-text"></span>
+          </div>
+
+          <!-- VIEW 1: LOG IN -->
+          <section id="view-signin" class="auth-view" role="tabpanel" aria-labelledby="tab-signin">
+            <h2 class="auth-view-title">Welcome back</h2>
+            <p class="auth-view-subtitle">Log in with your email and password to access your notes.</p>
+
+            <form id="form-signin" class="auth-form" novalidate>
+              <div class="auth-field">
+                <label for="signin-email" class="auth-label">
+                  Email <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="email"
+                    id="signin-email"
+                    class="auth-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <p class="auth-field-msg" id="signin-email-msg" aria-live="polite"></p>
+              </div>
+
+              <div class="auth-field">
+                <div class="auth-label-row">
+                  <label for="signin-password" class="auth-label">
+                    Password <span class="auth-required" aria-hidden="true">*</span>
+                  </label>
+                  <button
+                    type="button"
+                    class="auth-link-btn"
+                    data-switch-view="forgot"
+                  >
+                    Forgot password?
+                  </button>
+                </div>
+                <div class="auth-input-wrap">
+                  <input
+                    type="password"
+                    id="signin-password"
+                    class="auth-input has-toggle"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="auth-eye-btn"
+                    data-toggle-password="signin-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+                <p class="auth-field-msg" id="signin-password-msg" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" id="signin-submit" class="auth-submit-btn">
+                <span class="btn-label">Log In</span>
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+              </button>
+            </form>
+
+            <!-- Shown only when sign-in fails due to unconfirmed email -->
+            <div id="signin-resend-wrap" class="auth-inline-action" hidden>
+              <button type="button" id="signin-resend-btn" class="auth-secondary-btn">
+                Send verification code
+              </button>
+            </div>
+
+            <p class="auth-switch-note">
+              New to IT Theory Notes?
+              <button type="button" class="auth-link-btn" data-switch-view="signup">
+                Create an account
+              </button>
+            </p>
+          </section>
+
+          <!-- VIEW 2: SIGN UP -->
+          <section id="view-signup" class="auth-view" role="tabpanel" aria-labelledby="tab-signup" hidden>
+            <h2 class="auth-view-title">Create your account</h2>
+            <p class="auth-view-subtitle">Register with a username and verify your email to start studying.</p>
+
+            <form id="form-signup" class="auth-form" novalidate>
+              <div class="auth-field">
+                <label for="signup-username" class="auth-label">
+                  Username <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="text"
+                    id="signup-username"
+                    class="auth-input"
+                    placeholder="e.g. alex_9626"
+                    autocomplete="username"
+                    minlength="3"
+                    maxlength="20"
+                    required
+                  />
+                </div>
+                <p class="auth-field-msg" id="signup-username-msg" aria-live="polite">
+                  3–20 characters: letters, numbers, underscore (_), dot (.), or hyphen (-).
+                </p>
+              </div>
+
+              <div class="auth-field">
+                <label for="signup-email" class="auth-label">
+                  Email <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="email"
+                    id="signup-email"
+                    class="auth-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <p class="auth-field-msg" id="signup-email-msg" aria-live="polite"></p>
+              </div>
+
+              <div class="auth-field">
+                <label for="signup-password" class="auth-label">
+                  Password <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="password"
+                    id="signup-password"
+                    class="auth-input has-toggle"
+                    placeholder="Create a strong password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="auth-eye-btn"
+                    data-toggle-password="signup-password"
+                    aria-label="Show password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Strong Password Strength Meter -->
+                <div class="strength-wrap" id="signup-strength" data-level="none">
+                  <div class="strength-bar-row">
+                    <div class="strength-segments" aria-hidden="true">
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                    </div>
+                    <span class="strength-label" id="signup-strength-label"></span>
+                  </div>
+                  <ul class="strength-rules" id="signup-strength-rules">
+                    <li class="strength-rule" data-rule="length">8+ characters</li>
+                    <li class="strength-rule" data-rule="upper">Uppercase (A–Z)</li>
+                    <li class="strength-rule" data-rule="lower">Lowercase (a–z)</li>
+                    <li class="strength-rule" data-rule="number">Number (0–9)</li>
+                    <li class="strength-rule" data-rule="special">Special symbol (!@#$)</li>
+                  </ul>
+                </div>
+                <p class="auth-field-msg" id="signup-password-msg" aria-live="polite"></p>
+              </div>
+
+              <div class="auth-field">
+                <label for="signup-confirm" class="auth-label">
+                  Confirm Password <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="password"
+                    id="signup-confirm"
+                    class="auth-input has-toggle"
+                    placeholder="Retype your password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="auth-eye-btn"
+                    data-toggle-password="signup-confirm"
+                    aria-label="Show confirm password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+                <p class="auth-field-msg" id="signup-confirm-msg" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" id="signup-submit" class="auth-submit-btn">
+                <span class="btn-label">Create Account</span>
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+              </button>
+            </form>
+
+            <p class="auth-switch-note">
+              Already have an account?
+              <button type="button" class="auth-link-btn" data-switch-view="signin">
+                Log in
+              </button>
+            </p>
+          </section>
+
+          <!-- VIEW 3: FORGOT PASSWORD -->
+          <section id="view-forgot" class="auth-view" hidden>
+            <h2 class="auth-view-title">Reset your password</h2>
+            <p class="auth-view-subtitle">
+              Enter the email linked to your account and we'll send you a password reset link.
+            </p>
+
+            <form id="form-forgot" class="auth-form" novalidate>
+              <div class="auth-field">
+                <label for="forgot-email" class="auth-label">
+                  Email <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="email"
+                    id="forgot-email"
+                    class="auth-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <p class="auth-field-msg" id="forgot-email-msg" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" id="forgot-submit" class="auth-submit-btn">
+                <span class="btn-label">Send Reset Link</span>
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+              </button>
+            </form>
+
+            <p class="auth-switch-note">
+              Remembered your password?
+              <button type="button" class="auth-link-btn" data-switch-view="signin">
+                Back to Log In
+              </button>
+            </p>
+          </section>
+
+          <!-- VIEW 4: SET NEW PASSWORD (RECOVERY) -->
+          <section id="view-recovery" class="auth-view" hidden>
+            <h2 class="auth-view-title">Choose a new password</h2>
+            <p class="auth-view-subtitle">
+              Your reset link worked! Enter a new strong password below to secure your account.
+            </p>
+
+            <form id="form-recovery" class="auth-form" novalidate>
+              <div class="auth-field">
+                <label for="recovery-password" class="auth-label">
+                  New Password <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="password"
+                    id="recovery-password"
+                    class="auth-input has-toggle"
+                    placeholder="Create a strong new password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="auth-eye-btn"
+                    data-toggle-password="recovery-password"
+                    aria-label="Show new password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="strength-wrap" id="recovery-strength" data-level="none">
+                  <div class="strength-bar-row">
+                    <div class="strength-segments" aria-hidden="true">
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                    </div>
+                    <span class="strength-label" id="recovery-strength-label"></span>
+                  </div>
+                  <ul class="strength-rules" id="recovery-strength-rules">
+                    <li class="strength-rule" data-rule="length">8+ characters</li>
+                    <li class="strength-rule" data-rule="upper">Uppercase (A–Z)</li>
+                    <li class="strength-rule" data-rule="lower">Lowercase (a–z)</li>
+                    <li class="strength-rule" data-rule="number">Number (0–9)</li>
+                    <li class="strength-rule" data-rule="special">Special symbol (!@#$)</li>
+                  </ul>
+                </div>
+                <p class="auth-field-msg" id="recovery-password-msg" aria-live="polite"></p>
+              </div>
+
+              <div class="auth-field">
+                <label for="recovery-confirm" class="auth-label">
+                  Confirm New Password <span class="auth-required" aria-hidden="true">*</span>
+                </label>
+                <div class="auth-input-wrap">
+                  <input
+                    type="password"
+                    id="recovery-confirm"
+                    class="auth-input has-toggle"
+                    placeholder="Retype your new password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="auth-eye-btn"
+                    data-toggle-password="recovery-confirm"
+                    aria-label="Show confirm new password"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                      <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                      <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+                <p class="auth-field-msg" id="recovery-confirm-msg" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" id="recovery-submit" class="auth-submit-btn">
+                <span class="btn-label">Update Password</span>
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+              </button>
+            </form>
+          </section>
+
+          <!-- VIEW 5: VERIFY EMAIL WITH 6-DIGIT CODE -->
+          <section id="view-verify" class="auth-view" hidden>
+            <div class="auth-status-box">
+              <div class="auth-status-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <h2 id="verify-title">Enter verification code</h2>
+              <p id="verify-body">
+                We sent a verification code to
+                <span id="verify-email" class="auth-status-email"></span>.
+                Type it below to verify your email and finish creating your account.
+              </p>
+
+              <form id="form-verify" class="auth-form auth-otp-form" novalidate>
+                <div class="auth-field">
+                  <label for="verify-code" class="auth-label otp-label">
+                    Verification code <span class="auth-required" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="verify-code"
+                    class="auth-input otp-input"
+                    placeholder="00000000"
+                    inputmode="numeric"
+                    autocomplete="one-time-code"
+                    maxlength="10"
+                    pattern="[0-9]{6,10}"
+                    required
+                  />
+                  <p class="auth-field-msg" id="verify-code-msg" aria-live="polite"></p>
+                </div>
+
+                <button type="submit" id="verify-submit" class="auth-submit-btn">
+                  <span class="btn-label">Verify &amp; Continue</span>
+                  <span class="btn-spinner" aria-hidden="true" hidden></span>
+                </button>
+              </form>
+
+              <div class="auth-status-actions">
+                <button type="button" id="verify-resend-btn" class="auth-secondary-btn">
+                  Resend code
+                </button>
+                <button type="button" class="auth-link-btn" data-switch-view="signin">
+                  Back to Log In
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- VIEW 6: PASSWORD RESET SENT NOTICE -->
+          <section id="view-reset-sent" class="auth-view" hidden>
+            <div class="auth-status-box">
+              <div class="auth-status-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <h2>Check your inbox</h2>
+              <p>
+                If an account exists for
+                <span id="reset-sent-email" class="auth-status-email"></span>,
+                we've sent a password reset link. Click it to choose a new password.
+              </p>
+
+              <div class="auth-status-actions">
+                <button type="button" class="auth-submit-btn" data-switch-view="signin">
+                  Back to Log In
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="auth-footer">
+      <p>&copy; 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>

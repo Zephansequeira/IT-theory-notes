@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile settings — IT Theory Notes</title>
+    <link rel="icon" href="Imgs/icons/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/settings.css" />
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+    ></script>
+    <script defer src="supabase/supabase-config.js"></script>
+    <script defer src="javascript/supabase-client.js"></script>
+    <script defer src="javascript/password-utils.js"></script>
+    <script defer src="javascript/settings.js"></script>
+  </head>
+  <body class="settings-page auth-pending">
+    <!-- Header matching index.html -->
+    <header class="settings-header">
+      <div class="settings-header-inner">
+        <a href="index.html" class="settings-brand">
+          <img
+            src="Imgs/icons/logo.png"
+            alt="IT Theory Notes logo"
+            class="settings-logo"
+          />
+          <span class="settings-site-title">IT Theory Notes</span>
+        </a>
+        <span id="settings-user-pill" class="settings-user-pill" hidden></span>
+      </div>
+    </header>
+
+    <main class="settings-main" id="settings-main">
+      <!-- MAIN SETTINGS VIEW -->
+      <section id="view-settings" aria-labelledby="settings-heading">
+        <a href="index.html" class="settings-back-link">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back</span>
+        </a>
+
+        <p class="settings-eyebrow">Account</p>
+        <h1 class="settings-title" id="settings-heading">Profile settings</h1>
+
+        <div class="settings-stack">
+          <!-- Card 1: Member since only -->
+          <section
+            class="settings-card settings-card-compact"
+            aria-label="Membership date"
+          >
+            <div class="settings-member-row">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span
+                >Member since
+                <strong id="settings-member-since">&mdash;</strong></span
+              >
+            </div>
+          </section>
+
+          <!-- Card 2: Personal information (UI-only for Save changes) -->
+          <section
+            class="settings-card"
+            aria-labelledby="personal-info-heading"
+          >
+            <div class="settings-card-head">
+              <div class="settings-card-title-row">
+                <svg
+                  class="settings-card-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <h2 class="settings-card-title" id="personal-info-heading">
+                  Personal information
+                </h2>
+              </div>
+              <p class="settings-card-subtitle">
+                Update the name shown in your account.
+              </p>
+            </div>
+
+            <form id="form-profile" class="settings-form" novalidate>
+              <div class="settings-field">
+                <label for="profile-name" class="settings-label"
+                  >Username</label
+                >
+                <input
+                  type="text"
+                  id="profile-name"
+                  class="settings-input"
+                  placeholder="Your username"
+                  autocomplete="username"
+                  maxlength="20"
+                />
+              </div>
+
+              <div class="settings-field">
+                <div class="settings-label-row">
+                  <label for="profile-email" class="settings-label"
+                    >Email</label
+                  >
+                  <span
+                    id="email-verified-badge"
+                    class="settings-verified-badge"
+                    hidden
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <span>Verified</span>
+                  </span>
+                </div>
+                <input
+                  type="email"
+                  id="profile-email"
+                  class="settings-input"
+                  readonly
+                />
+              </div>
+
+              <p
+                id="profile-notice"
+                class="settings-notice"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></p>
+
+              <div class="settings-btn-row">
+                <button
+                  type="submit"
+                  id="profile-save-btn"
+                  class="settings-btn-primary"
+                  disabled
+                >
+                  Save changes
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Card 3: Password (UI-only for now) -->
+          <section class="settings-card" aria-labelledby="password-heading">
+            <div class="settings-card-head compact">
+              <div class="settings-card-title-row">
+                <svg
+                  class="settings-card-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"
+                  ></path>
+                </svg>
+                <h2 class="settings-card-title" id="password-heading">
+                  Password
+                </h2>
+              </div>
+              <p class="settings-card-subtitle">
+                Change your password using your current password or reset your
+                password.
+              </p>
+            </div>
+
+            <!-- Default 2-button state (Image 3) -->
+            <div id="password-actions" class="settings-btn-row">
+              <button
+                type="button"
+                id="btn-open-change-password"
+                class="settings-btn-secondary"
+              >
+                Change password
+              </button>
+              <button
+                type="button"
+                id="btn-open-reset-password"
+                class="settings-btn-secondary"
+              >
+                Forgot current password?
+              </button>
+            </div>
+
+            <p id="password-status-notice" class="settings-notice is-success" role="status" aria-live="polite" hidden></p>
+
+            <!-- Expanded Change password form (Image 4) -->
+            <form
+              id="form-change-password"
+              class="settings-form"
+              novalidate
+              hidden
+            >
+              <div class="settings-field">
+                <label for="current-password" class="settings-label">
+                  Current password
+                </label>
+                <div class="settings-input-wrap">
+                  <input
+                    type="password"
+                    id="current-password"
+                    class="settings-input has-toggle"
+                    autocomplete="current-password"
+                  />
+                  <button
+                    type="button"
+                    class="settings-eye-btn"
+                    data-toggle-password="current-password"
+                    aria-label="Show current password"
+                    aria-pressed="false"
+                  >
+                    <svg
+                      class="icon-eye"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                      ></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg
+                      class="icon-eye-off"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      hidden
+                    >
+                      <path
+                        d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"
+                      ></path>
+                      <path
+                        d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"
+                      ></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="settings-field">
+                <label for="new-password" class="settings-label">
+                  New password
+                  <span class="settings-required" aria-hidden="true">*</span>
+                </label>
+                <div class="settings-input-wrap">
+                  <input
+                    type="password"
+                    id="new-password"
+                    class="settings-input has-toggle"
+                    placeholder="Create a strong password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="settings-eye-btn"
+                    data-toggle-password="new-password"
+                    aria-label="Show new password"
+                    aria-pressed="false"
+                  >
+                    <svg
+                      class="icon-eye"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                      ></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg
+                      class="icon-eye-off"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      hidden
+                    >
+                      <path
+                        d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"
+                      ></path>
+                      <path
+                        d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"
+                      ></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Shared Strong Password Strength Meter (same as Sign Up) -->
+                <div
+                  class="strength-wrap"
+                  id="settings-strength"
+                  data-level="none"
+                >
+                  <div class="strength-bar-row">
+                    <div class="strength-segments" aria-hidden="true">
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                      <span class="strength-seg"></span>
+                    </div>
+                    <span
+                      class="strength-label"
+                      id="settings-strength-label"
+                    ></span>
+                  </div>
+                  <ul class="strength-rules" id="settings-strength-rules">
+                    <li class="strength-rule" data-rule="length">
+                      8+ characters
+                    </li>
+                    <li class="strength-rule" data-rule="upper">
+                      Uppercase (A&ndash;Z)
+                    </li>
+                    <li class="strength-rule" data-rule="lower">
+                      Lowercase (a&ndash;z)
+                    </li>
+                    <li class="strength-rule" data-rule="number">
+                      Number (0&ndash;9)
+                    </li>
+                    <li class="strength-rule" data-rule="special">
+                      Special symbol (!@#$)
+                    </li>
+                  </ul>
+                </div>
+                <p
+                  class="settings-field-msg"
+                  id="new-password-msg"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <div class="settings-field">
+                <label for="confirm-new-password" class="settings-label">
+                  Confirm new password
+                  <span class="settings-required" aria-hidden="true">*</span>
+                </label>
+                <div class="settings-input-wrap">
+                  <input
+                    type="password"
+                    id="confirm-new-password"
+                    class="settings-input has-toggle"
+                    placeholder="Retype your password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="settings-eye-btn"
+                    data-toggle-password="confirm-new-password"
+                    aria-label="Show confirm new password"
+                    aria-pressed="false"
+                  >
+                    <svg
+                      class="icon-eye"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                      ></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg
+                      class="icon-eye-off"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      hidden
+                    >
+                      <path
+                        d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"
+                      ></path>
+                      <path
+                        d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"
+                      ></path>
+                      <path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"></path>
+                      <line x1="1" y1="1" x2="23" y2="23"></line>
+                    </svg>
+                  </button>
+                </div>
+                <p
+                  class="settings-field-msg"
+                  id="confirm-new-password-msg"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <p
+                id="password-notice"
+                class="settings-notice"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></p>
+
+              <div class="settings-btn-row">
+                <button
+                  type="submit"
+                  id="btn-update-password"
+                  class="settings-btn-primary"
+                  disabled
+                >
+                  Update password
+                </button>
+                <button
+                  type="button"
+                  id="btn-cancel-password"
+                  class="settings-btn-secondary"
+                >
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Card 4: Sign out (Fully wired to Supabase) -->
+          <section class="settings-card" aria-labelledby="signout-heading">
+            <div class="settings-card-head compact">
+              <h2 class="settings-card-title" id="signout-heading">Sign out</h2>
+              <p class="settings-card-subtitle">
+                Sign out of your account on this device.
+              </p>
+            </div>
+            <button type="button" id="btn-signout" class="settings-btn-signout">
+              Sign out
+            </button>
+          </section>
+        </div>
+      </section>
+
+      <!-- RESET PASSWORD VIEW (Image 5 — Back returns to Settings) -->
+      <section
+        id="view-reset-password"
+        class="reset-card"
+        aria-labelledby="reset-heading"
+        hidden
+      >
+        <h1 class="reset-card-title" id="reset-heading">Reset your password</h1>
+        <p class="reset-card-subtitle">
+          Enter your email to request a password reset link.
+        </p>
+
+        <form id="form-reset-password" class="settings-form" novalidate>
+          <div class="settings-field">
+            <label for="reset-email" class="settings-label">Email</label>
+            <input
+              type="email"
+              id="reset-email"
+              class="settings-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <p
+            id="reset-notice"
+            class="settings-notice"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
+
+          <button
+            type="submit"
+            id="btn-send-reset"
+            class="settings-btn-primary full-width"
+          >
+            Send reset link
+          </button>
+        </form>
+
+        <div class="reset-back-wrap">
+          <button type="button" id="btn-reset-back" class="reset-back-btn">
+            Back
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="settings-footer">
+      <p>&copy; 2025 IT Theory Notes</p>
+    </footer>
+  </body>
+</html>

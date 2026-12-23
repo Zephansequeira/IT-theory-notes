@@ -11,18 +11,45 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="supabase/supabase-config.js"></script>
+    <script defer src="javascript/supabase-client.js"></script>
+    <script defer src="javascript/nav-auth.js"></script>
     <script defer src="javascript/search-index.js"></script>
     <script defer src="javascript/home.js"></script>
   </head>
-  <body class="index">
-    <!-- Minimal Header: Logo, Title, Dashboard -->
+  <body class="index auth-pending">
+    <!-- Minimal Header: Logo, Title, Dashboard & Account Controls -->
     <header class="home-header">
       <div class="home-header-inner">
         <a href="index.html" class="home-brand">
           <img src="Imgs/icons/logo.png" alt="IT Theory Notes logo" class="home-logo" />
           <span class="home-site-title">IT Theory Notes</span>
         </a>
-        <a href="index.html" class="home-dashboard-link">Dashboard</a>
+        <div class="home-header-actions">
+          <span id="auth-user-pill" class="auth-user-pill" hidden></span>
+          <a
+            href="settings.html"
+            id="auth-settings-link"
+            class="auth-settings-btn"
+            aria-label="Profile settings"
+            title="Profile settings"
+            hidden
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </a>
+        </div>
       </div>
     </header>
 

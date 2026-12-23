@@ -280,6 +280,33 @@
     padding: 0.65rem 1.4rem;
   }
 
+  .index .home-header-actions {
+    gap: 0.6rem;
+  }
+
+  .index .auth-user-pill {
+    font-size: 1.25rem;
+    padding: 0.55rem 1.05rem;
+    max-width: 13rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .index .auth-settings-btn {
+    width: 3.4rem;
+    height: 3.4rem;
+  }
+
+  .index .auth-settings-btn svg {
+    width: 1.7rem;
+    height: 1.7rem;
+  }
+
+  .index .auth-logout-btn {
+    font-size: 1.25rem;
+    padding: 0.58rem 1.1rem;
+  }
+
   .index .home-main {
     padding: 2.4rem 1.4rem 4rem;
   }
