@@ -200,11 +200,6 @@ main li::before {
   align-items: start;
 }
 
-.s-b-s--box {
-  max-width: 100%;
-  margin: 0;
-}
-
 /* STANDARIZED: DEFINITION-BOX  */
 
 .definition-box {
@@ -749,7 +744,7 @@ section[id] {
   font-weight: 700;
   color: #2c3e50;
   text-align: left;
-  margin-bottom: 1rem;
+  margin: 2rem 0rem;
   position: relative;
 }
 
@@ -882,76 +877,6 @@ section[id] {
 }
 
 /* ______________________________________ */
-
-/* SPECIAL : GLASS BOX CODE */
-
-.glass-box {
-  max-width: 300px;
-  margin: 3rem 1rem;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.18) 0%,
-    rgba(200, 220, 255, 0.12) 100%
-  );
-  border-radius: 2.4rem;
-  box-shadow:
-    0 8px 32px 0 rgba(44, 62, 80, 0.22),
-    0 1.5px 8px 0 rgba(200, 220, 255, 0.18);
-  padding: 2.8rem 2.2rem;
-  font-family: "Nunito", sans-serif;
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(25%) saturate(180%);
-  border: 2px solid rgba(255, 255, 255, 0.35);
-  outline: 1.5px solid rgba(100, 180, 255, 0.18);
-}
-
-.glass-box table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0 1.4rem;
-}
-
-.glass-box td {
-  background: linear-gradient(
-    120deg,
-    rgba(255, 255, 255, 0.38) 0%,
-    rgba(200, 220, 255, 0.22) 100%
-  );
-  border-radius: 1.4rem;
-  font-size: 1.8rem;
-  font-weight: 600;
-  color: #222;
-  padding: 1.4rem 1.8rem;
-  box-shadow:
-    0 2px 12px rgba(44, 62, 80, 0.14),
-    0 0px 8px #fff;
-  display: flex;
-  align-items: center;
-  gap: 1.2rem;
-  transition:
-    background 0.3s,
-    color 0.3s,
-    box-shadow 0.3s;
-  border: 1.5px solid rgba(255, 255, 255, 0.28);
-  outline: 1px solid rgba(100, 180, 255, 0.12);
-  backdrop-filter: blur(12px) saturate(160%);
-  -webkit-backdrop-filter: blur(12px) saturate(160%);
-}
-
-.glass-box td:hover {
-  background: linear-gradient(
-    120deg,
-    rgba(200, 220, 255, 0.38) 0%,
-    rgba(255, 255, 255, 0.22) 100%
-  );
-  color: #1565c0;
-  box-shadow:
-    0 4px 24px rgba(44, 62, 80, 0.22),
-    0 0px 12px #fff;
-  border: 1px solid rgba(100, 180, 255, 0.28);
-}
-
-/* _____________________________________ */
 
 /* Index page — Version B (Study Hub) */
 .index {
